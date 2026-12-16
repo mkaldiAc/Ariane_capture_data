@@ -1,0 +1,17 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "CLASSE_V",
+  "sequence": 7,
+  "mode": "CAPTATION_INCREMENTALE",
+  "ariane_version": "1.5.2",
+  "structure_version": "STR-002",
+  "immutable": true,
+  "files": {
+    "sources": "sources.json",
+    "observations": "observations.json",
+    "relations": "relations.json",
+    "anomalies": "anomalies.json",
+    "objets_candidats": "objets_candidats.json",
+    "propositions_structure": "propositions_structure.json"
+  }
+}

@@ -42,6 +42,13 @@
       "mode": "CAPTATION_INCREMENTALE",
       "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/ATTESTATION_ASSURANCE",
       "structure_version": "STR-002"
+    },
+    {
+      "capture_id": "CLASSE_V",
+      "sequence": 7,
+      "mode": "CAPTATION_INCREMENTALE",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/CLASSE_V",
+      "structure_version": "STR-002"
     }
   ],
   "structures": [

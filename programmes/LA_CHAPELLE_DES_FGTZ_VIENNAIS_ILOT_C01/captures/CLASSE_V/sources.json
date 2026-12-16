@@ -1,0 +1,17 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "CLASSE_V",
+  "sources": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "filename": "CLASSE_V.pdf",
+      "document_type": "Comité d’engagement Aiguillon Classe V et annexes administratives, RESAO, label santé et étude environnementale",
+      "document_date": "2025-11-12",
+      "sha256": "d395c66a52dabca6075316fbb0f3e02b50da8658a537af82fafdf644877d26f9",
+      "page_count": 111,
+      "comment": "Dossier CEA du 12/11/2025, annexes datées séparément (agrément locatif 21/12/2023, analyse environnementale 01/07/2024, agrément BRS 29/01/2025, permis 31/03/2025, audit santé 23/06/2025). Extraction texte des 111 pages, OCR ciblé des pages numérisées, contrôle visuel des pièces déterminantes. Données de conception / décision, pas constat d’exécution. Numérotation des pages du PDF assemblé."
+    }
+  ]
+}

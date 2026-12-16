@@ -1,0 +1,59 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "CLASSE_V",
+  "objects": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "structure_version": "STR-002",
+      "object_id": "PAR_AM_352",
+      "object_type": "PAR",
+      "object_status": "CANDIDAT_STRUCTURE",
+      "label": "Parcelle cadastrale AM 352",
+      "parent_object_id": "FON",
+      "candidate_anomaly_id": "ANO_CLASSE_V_0001",
+      "confidence_score": 99
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "structure_version": "STR-002",
+      "object_id": "PAR_AM_353",
+      "object_type": "PAR",
+      "object_status": "CANDIDAT_STRUCTURE",
+      "label": "Parcelle cadastrale AM 353",
+      "parent_object_id": "FON",
+      "candidate_anomaly_id": "ANO_CLASSE_V_0002",
+      "confidence_score": 99
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "structure_version": "STR-002",
+      "object_id": "PAR_AM_354",
+      "object_type": "PAR",
+      "object_status": "CANDIDAT_STRUCTURE",
+      "label": "Parcelle cadastrale AM 354",
+      "parent_object_id": "FON",
+      "candidate_anomaly_id": "ANO_CLASSE_V_0003",
+      "confidence_score": 99
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "structure_version": "STR-002",
+      "object_id": "PAR_AM_355",
+      "object_type": "PAR",
+      "object_status": "CANDIDAT_STRUCTURE",
+      "label": "Parcelle cadastrale AM 355",
+      "parent_object_id": "FON",
+      "candidate_anomaly_id": "ANO_CLASSE_V_0004",
+      "confidence_score": 99
+    }
+  ],
+  "structure_version": "STR-002"
+}

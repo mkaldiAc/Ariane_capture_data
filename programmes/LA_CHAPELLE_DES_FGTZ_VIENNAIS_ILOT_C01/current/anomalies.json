@@ -1638,6 +1638,222 @@
       "description": "JOURDANIERE NATURE SARL : période documentée du 01/01/2025 au 30/06/2025 ; absence d’attestation renouvelée dans ce jeu. Ne pas conclure à l’absence de couverture.",
       "confidence_score": 95,
       "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0001",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_352",
+      "source_reference": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 352, 201 m²",
+      "description": "Parcelle AM 352 (201 m²) identifiée comme terrain des maisons dans l’étude du 01/07/2024 ; absente de STR-002. L’étude ne prouve ni acquisition ni rattachement à une maison nommée.",
+      "confidence_score": 99,
+      "resolution_status": "OUVERTE",
+      "proposed_object_type": "PAR",
+      "proposal_ids": [
+        "PROP_CLASSE_V_0001"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0002",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_353",
+      "source_reference": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 353, 198 m²",
+      "description": "Parcelle AM 353 (198 m²) identifiée comme terrain des maisons dans l’étude du 01/07/2024 ; absente de STR-002. L’étude ne prouve ni acquisition ni rattachement à une maison nommée.",
+      "confidence_score": 99,
+      "resolution_status": "OUVERTE",
+      "proposed_object_type": "PAR",
+      "proposal_ids": [
+        "PROP_CLASSE_V_0002"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0003",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_354",
+      "source_reference": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 354, 193 m²",
+      "description": "Parcelle AM 354 (193 m²) identifiée comme terrain des maisons dans l’étude du 01/07/2024 ; absente de STR-002. L’étude ne prouve ni acquisition ni rattachement à une maison nommée.",
+      "confidence_score": 99,
+      "resolution_status": "OUVERTE",
+      "proposed_object_type": "PAR",
+      "proposal_ids": [
+        "PROP_CLASSE_V_0003"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0004",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_355",
+      "source_reference": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 355, 208 m²",
+      "description": "Parcelle AM 355 (208 m²) identifiée comme terrain des maisons dans l’étude du 01/07/2024 ; absente de STR-002. L’étude ne prouve ni acquisition ni rattachement à une maison nommée.",
+      "confidence_score": 99,
+      "resolution_status": "OUVERTE",
+      "proposed_object_type": "PAR",
+      "proposal_ids": [
+        "PROP_CLASSE_V_0004"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0005",
+      "anomaly_type": "INCOHERENCE_STRUCTURE",
+      "object_id": "ZSE_COL",
+      "source_reference": "PDF p. 68 — Étude environnementale 01/07/2024 : 5 places collectives RDC ; CEA p.8 : 6",
+      "description": "Comptage documentaire 5, STR-002 6 ; écart de 1. Sources divergentes, aucune identité individuelle démontrée ; aucun changement exécuté.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_count": 5,
+      "validated_count": 6,
+      "proposal_ids": [
+        "PROP_CLASSE_V_0005"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0006",
+      "anomaly_type": "INCOHERENCE_STRUCTURE",
+      "object_id": "ZSE_MAISONS",
+      "source_reference": "PDF p. 68 — Étude environnementale 01/07/2024 : 4 places maisons ; CEA p.8 : 8 (4 aériennes + 4 carport)",
+      "description": "Comptage documentaire 4, STR-002 8 ; écart de 4. Sources divergentes, aucune identité individuelle démontrée ; aucun changement exécuté.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_count": 4,
+      "validated_count": 8,
+      "proposal_ids": [
+        "PROP_CLASSE_V_0006"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0007",
+      "anomaly_type": "INCOHERENCE_STRUCTURE",
+      "object_id": "ZSI_SS",
+      "source_reference": "PDF p. 9 — CEA p.9 : 37 stationnements en infrastructure ; tableau CEA p.8 et étude p.68 : 31",
+      "description": "Comptage documentaire 37, STR-002 31 ; écart de 6. Sources divergentes, aucune identité individuelle démontrée ; aucun changement exécuté.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_count": 37,
+      "validated_count": 31,
+      "proposal_ids": [
+        "PROP_CLASSE_V_0007"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0008",
+      "anomaly_type": "INCOHERENCE_STRUCTURE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 7 — En-tête « 44 Logements » puis détail 21 + 16 + 4 ; p.1 et RESAO 41",
+      "description": "Total 44 isolé contredit par le détail 41 (identique à STR-002). Écart de 3 à qualifier sans identité individuelle.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_count": 44,
+      "validated_count": 41,
+      "proposal_ids": [
+        "PROP_CLASSE_V_0008"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0009",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 7 — Financement : 19 PLUS, 18 PLAI ; ventilation A/B et par typologie",
+      "description": "Excepté les deux T1 exclusivement PLAI, les catégories de financement locatif ne sont pas affectables aux 35 logements restants ; ne pas répartir arbitrairement.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0010",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 42–43 — RESAO — en-têtes génériques LA VILLE, LE NOM, département 01, zéros de trame",
+      "description": "Seules les lignes de logements identifiés et les cellules SHAB/typologie renseignées sont exploitées. Métadonnées génériques et valeurs nulles de trame ignorées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0011",
+      "anomaly_type": "AUTRE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 39, 43 — Agrément BRS et RESAO — SHAB MI2, MI3, MI4 divergent de 0,10 m²",
+      "description": "Surfaces contradictoires pour trois maisons ; conserver les deux sources, sans arbitrer.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0012",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 68 — Étude environnementale : 79 emplacements vélos dans 3 locaux (20 + 18 dans A, 41 dans B)",
+      "description": "Pas d’attribut canonique de capacité en emplacements vélos ; trois locaux cohérents avec la structure.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0013",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 9 — Production d’eau chaude par PAC collective pour deux bâtiments",
+      "description": "Pas d’attribut canonique dédié au type de générateur ECS collectif ; type de stockage non déduit du générateur.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0014",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 5, 32, 34 — CEA indique permis purgés ; attestations municipales de non-retrait ne certifient pas le non-recours",
+      "description": "Le dossier municipal ne suffit pas à démontrer l’absence de recours ; pas de date administrative inventée.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CLASSE_V",
+      "source_id": "SRC_CLASSE_V",
+      "anomaly_id": "ANO_CLASSE_V_0015",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 7–12, 35–40 — Montage et décisions de financement — données financières détaillées",
+      "description": "Montants et conditions financières hors attributs canoniques dédiés ; non reproduits.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
     }
   ]
 }
