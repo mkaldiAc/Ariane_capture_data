@@ -14,6 +14,13 @@
       "mode": "CAPTATION_INCREMENTALE",
       "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/TABLEAU_SURFACE",
       "structure_version": "STR-001"
+    },
+    {
+      "capture_id": "LISTING_ENTREPRISES",
+      "sequence": 3,
+      "mode": "CAPTATION_INCREMENTALE",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/LISTING_ENTREPRISES",
+      "structure_version": "STR-001"
     }
   ],
   "structures": [

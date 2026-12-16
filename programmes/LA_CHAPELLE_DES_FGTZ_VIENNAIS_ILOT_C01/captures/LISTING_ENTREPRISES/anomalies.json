@@ -1,0 +1,397 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "LISTING_ENTREPRISES",
+  "anomalies": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0001",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 01 — TERRASSEMENT VRD — GENDROT TP",
+      "description": "L’entreprise GENDROT TP est identifiée pour le lot 01 TERRASSEMENT VRD à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_terrassement et entreprise_vrd à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "01",
+        "lot_label": "TERRASSEMENT VRD",
+        "company_raw": "GENDROT TP",
+        "possible_attribute_ids": [
+          "entreprise_terrassement",
+          "entreprise_vrd"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0002",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 02 — GROS OEUVRE — CCE",
+      "description": "L’entreprise CCE est identifiée pour le lot 02 GROS OEUVRE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_go à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "02",
+        "lot_label": "GROS OEUVRE",
+        "company_raw": "CCE",
+        "possible_attribute_ids": [
+          "entreprise_go"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0003",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 03 — CHARPENTE BARDAGE — CMCO",
+      "description": "L’entreprise CMCO est identifiée pour le lot 03 CHARPENTE BARDAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_charpente à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "03",
+        "lot_label": "CHARPENTE BARDAGE",
+        "company_raw": "CMCO",
+        "possible_attribute_ids": [
+          "entreprise_charpente"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0004",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 04 — RAVALEMENT ITE — IMR",
+      "description": "L’entreprise IMR est identifiée pour le lot 04 RAVALEMENT ITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ravalement à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "04",
+        "lot_label": "RAVALEMENT ITE",
+        "company_raw": "IMR",
+        "possible_attribute_ids": [
+          "entreprise_ravalement"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0005",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 05 — COUVERTURE — CMCO",
+      "description": "L’entreprise CMCO est identifiée pour le lot 05 COUVERTURE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_couverture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "05",
+        "lot_label": "COUVERTURE",
+        "company_raw": "CMCO",
+        "possible_attribute_ids": [
+          "entreprise_couverture"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0006",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 06 — ETANCHEITE — SOPREMA",
+      "description": "L’entreprise SOPREMA est identifiée pour le lot 06 ETANCHEITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_etancheite à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "06",
+        "lot_label": "ETANCHEITE",
+        "company_raw": "SOPREMA",
+        "possible_attribute_ids": [
+          "entreprise_etancheite"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0007",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 07 — MEN EXTERIEURES — RENAULT",
+      "description": "L’entreprise RENAULT est identifiée pour le lot 07 MEN EXTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_exterieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "07",
+        "lot_label": "MEN EXTERIEURES",
+        "company_raw": "RENAULT",
+        "possible_attribute_ids": [
+          "entreprise_menuiseries_exterieures"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0008",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 08 — PORTE AUTO — ABF35",
+      "description": "L’entreprise ABF35 est identifiée pour le lot 08 PORTE AUTO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_porte_automatique à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "08",
+        "lot_label": "PORTE AUTO",
+        "company_raw": "ABF35",
+        "possible_attribute_ids": [
+          "entreprise_porte_automatique"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0009",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 09 — SERRURERIE — ARCOM",
+      "description": "L’entreprise ARCOM est identifiée pour le lot 09 SERRURERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_serrurerie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "09",
+        "lot_label": "SERRURERIE",
+        "company_raw": "ARCOM",
+        "possible_attribute_ids": [
+          "entreprise_serrurerie"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0010",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 10 — MEN INTERIEURES — RENAULT",
+      "description": "L’entreprise RENAULT est identifiée pour le lot 10 MEN INTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_interieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "10",
+        "lot_label": "MEN INTERIEURES",
+        "company_raw": "RENAULT",
+        "possible_attribute_ids": [
+          "entreprise_menuiseries_interieures"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0011",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 11 — CLOISONS ISOLATION — FRANGEUL",
+      "description": "L’entreprise FRANGEUL est identifiée pour le lot 11 CLOISONS ISOLATION à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_cloisons à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "11",
+        "lot_label": "CLOISONS ISOLATION",
+        "company_raw": "FRANGEUL",
+        "possible_attribute_ids": [
+          "entreprise_cloisons"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0012",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 12 — REV DE SOLS — CRLC",
+      "description": "L’entreprise CRLC est identifiée pour le lot 12 REV DE SOLS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_revetement_sol_faience à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "12",
+        "lot_label": "REV DE SOLS",
+        "company_raw": "CRLC",
+        "possible_attribute_ids": [
+          "entreprise_revetement_sol_faience"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0013",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 13 — PEINTURE NETTOYAGE — GUERIN PEINTURES",
+      "description": "L’entreprise GUERIN PEINTURES est identifiée pour le lot 13 PEINTURE NETTOYAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_peinture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "13",
+        "lot_label": "PEINTURE NETTOYAGE",
+        "company_raw": "GUERIN PEINTURES",
+        "possible_attribute_ids": [
+          "entreprise_peinture"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0014",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 14 — ASCENSEUR — ORONA",
+      "description": "L’entreprise ORONA est identifiée pour le lot 14 ASCENSEUR à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ascenseur à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "14",
+        "lot_label": "ASCENSEUR",
+        "company_raw": "ORONA",
+        "possible_attribute_ids": [
+          "entreprise_ascenseur"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0015",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 15 — PLOMBERIE — MAHEY",
+      "description": "L’entreprise MAHEY est identifiée pour le lot 15 PLOMBERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_plomberie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "15",
+        "lot_label": "PLOMBERIE",
+        "company_raw": "MAHEY",
+        "possible_attribute_ids": [
+          "entreprise_plomberie"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0016",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 16 — CFO — BERNARD Electricté",
+      "description": "L’entreprise BERNARD Electricté est identifiée pour le lot 16 CFO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfo à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "16",
+        "lot_label": "CFO",
+        "company_raw": "BERNARD Electricté",
+        "possible_attribute_ids": [
+          "entreprise_electricite_cfo"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0017",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 17 — CFA — SYGMATEL",
+      "description": "L’entreprise SYGMATEL est identifiée pour le lot 17 CFA à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfa à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "17",
+        "lot_label": "CFA",
+        "company_raw": "SYGMATEL",
+        "possible_attribute_ids": [
+          "entreprise_electricite_cfa"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0018",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 18 — ESPACES VERTS — JOURDANIERE NAT",
+      "description": "L’entreprise JOURDANIERE NAT est identifiée pour le lot 18 ESPACES VERTS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_espaces_verts à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "18",
+        "lot_label": "ESPACES VERTS",
+        "company_raw": "JOURDANIERE NAT",
+        "possible_attribute_ids": [
+          "entreprise_espaces_verts"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0019",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "PDF p. 1, lignes Facilitateur insertion et Concessionnaire",
+      "description": "Le catalogue ne propose pas d’attribut canonique dédié pour ces rôles. La liste ne démontre ni les identifiants de points de livraison ni les relations de desserte physique.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "role": "FACILITATEUR INSERTION",
+          "company": "ATOUT CLAUSES"
+        },
+        {
+          "role": "AEP",
+          "company": "EDBR"
+        },
+        {
+          "role": "ELECTRICITE",
+          "company": "ENEDIS"
+        },
+        {
+          "role": "TELECOM",
+          "company": "SOLUTEL"
+        }
+      ]
+    }
+  ]
+}

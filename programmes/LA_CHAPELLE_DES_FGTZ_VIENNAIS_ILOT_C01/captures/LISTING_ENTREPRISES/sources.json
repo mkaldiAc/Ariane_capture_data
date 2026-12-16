@@ -1,0 +1,17 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "LISTING_ENTREPRISES",
+  "sources": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "filename": "06 Listing entreprise et équipe chantier.pdf",
+      "document_type": "Extrait du compte rendu de chantier n°23 — listing intervenants et entreprises DET / OPC",
+      "document_date": "2026-10-29",
+      "sha256": "4d58f3bcd7f7abea2f81bb6b224963ae55c5b67fd24d74a5371cbbd52704fb42",
+      "page_count": 2,
+      "comment": "Extrait de 2 pages du CR n°23 du 29/10/2026, footer p.2 sur 11 du document original. CAMELIA : 37 logements collectifs ; BUCOLIA : 4 maisons individuelles, concordant avec STR-001. Le listing mentionne les lots de travaux à l’échelle de l’opération et ne les ventile pas par bâtiment. Les coordonnées nominatives et les informations de présence ne relèvent pas des attributs canoniques."
+    }
+  ]
+}
