@@ -83,8 +83,17 @@
       "description": "Ajouter la parcelle AM 352 (201 m²) sous FON après validation humaine.",
       "evidence": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 352, 201 m²",
       "confidence_score": 99,
-      "resolution_status": "A_TRAITER",
-      "decision_history": []
+      "resolution_status": "TRAITEE",
+      "decision_history": [
+        {
+          "from_status": "A_TRAITER",
+          "to_status": "TRAITEE",
+          "reason": "Approbation humaine explicite de l'opération AJOUT de PAR_AM_352 sous FON (VALIDER_STRUCTURE).",
+          "decided_at": "2026-12-16T21:18:31.661Z",
+          "action": "VALIDER_STRUCTURE",
+          "structure_version": "STR-003"
+        }
+      ]
     },
     {
       "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
@@ -102,8 +111,17 @@
       "description": "Ajouter la parcelle AM 353 (198 m²) sous FON après validation humaine.",
       "evidence": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 353, 198 m²",
       "confidence_score": 99,
-      "resolution_status": "A_TRAITER",
-      "decision_history": []
+      "resolution_status": "TRAITEE",
+      "decision_history": [
+        {
+          "from_status": "A_TRAITER",
+          "to_status": "TRAITEE",
+          "reason": "Approbation humaine explicite de l'opération AJOUT de PAR_AM_353 sous FON (VALIDER_STRUCTURE).",
+          "decided_at": "2026-12-16T21:18:31.661Z",
+          "action": "VALIDER_STRUCTURE",
+          "structure_version": "STR-003"
+        }
+      ]
     },
     {
       "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
@@ -121,8 +139,17 @@
       "description": "Ajouter la parcelle AM 354 (193 m²) sous FON après validation humaine.",
       "evidence": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 354, 193 m²",
       "confidence_score": 99,
-      "resolution_status": "A_TRAITER",
-      "decision_history": []
+      "resolution_status": "TRAITEE",
+      "decision_history": [
+        {
+          "from_status": "A_TRAITER",
+          "to_status": "TRAITEE",
+          "reason": "Approbation humaine explicite de l'opération AJOUT de PAR_AM_354 sous FON (VALIDER_STRUCTURE).",
+          "decided_at": "2026-12-16T21:18:31.661Z",
+          "action": "VALIDER_STRUCTURE",
+          "structure_version": "STR-003"
+        }
+      ]
     },
     {
       "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
@@ -140,8 +167,17 @@
       "description": "Ajouter la parcelle AM 355 (208 m²) sous FON après validation humaine.",
       "evidence": "PDF p. 66 — Analyse environnementale §3.1.2 — parcelle AM 355, 208 m²",
       "confidence_score": 99,
-      "resolution_status": "A_TRAITER",
-      "decision_history": []
+      "resolution_status": "TRAITEE",
+      "decision_history": [
+        {
+          "from_status": "A_TRAITER",
+          "to_status": "TRAITEE",
+          "reason": "Approbation humaine explicite de l'opération AJOUT de PAR_AM_355 sous FON (VALIDER_STRUCTURE).",
+          "decided_at": "2026-12-16T21:18:31.661Z",
+          "action": "VALIDER_STRUCTURE",
+          "structure_version": "STR-003"
+        }
+      ]
     },
     {
       "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",

@@ -59,11 +59,15 @@
     {
       "structure_version": "STR-002",
       "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/structures/STR-002"
+    },
+    {
+      "structure_version": "STR-003",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/structures/STR-003"
     }
   ],
   "current": {
     "available": true,
-    "structure_version": "STR-002",
+    "structure_version": "STR-003",
     "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/current"
   }
 }

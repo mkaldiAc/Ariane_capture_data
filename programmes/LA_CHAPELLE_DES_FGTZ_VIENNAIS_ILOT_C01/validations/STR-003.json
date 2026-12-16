@@ -1,0 +1,126 @@
+{
+  "validation_id": "VAL_STR-003",
+  "action": "VALIDER_STRUCTURE",
+  "human_approval": true,
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "source_structure_version": "STR-002",
+  "target_structure_version": "STR-003",
+  "changes": [
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_352",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0001"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_353",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0002"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_354",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0003"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_355",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0004"
+      ]
+    }
+  ],
+  "ariane_version": "1.5.2",
+  "source_capture_id": "CLASSE_V",
+  "source_capture_commit": "f72778d6a59c9e25346d7c7093807b4fed9209cb",
+  "normative_commit": "3cbc512b66d0eea05b2ed5a81cafa8a5d31c5fe8",
+  "validated_at": "2026-12-16T21:18:31.661Z",
+  "approved_candidate_object_ids": [
+    "PAR_AM_352",
+    "PAR_AM_353",
+    "PAR_AM_354",
+    "PAR_AM_355"
+  ],
+  "requested_changes": [],
+  "applied_changes": [
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_352",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0001"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_353",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0002"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_354",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0003"
+      ]
+    },
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_355",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_CLASSE_V_0004"
+      ]
+    }
+  ],
+  "not_applied_changes": [],
+  "validated_object_count": 545,
+  "promoted_to_current": {
+    "sources": 0,
+    "observations": 12,
+    "relations": 0,
+    "anomalies": 0
+  },
+  "promoted_observation_ids": [
+    "OBS_CLASSE_V_00259",
+    "OBS_CLASSE_V_00260",
+    "OBS_CLASSE_V_00261",
+    "OBS_CLASSE_V_00262",
+    "OBS_CLASSE_V_00263",
+    "OBS_CLASSE_V_00264",
+    "OBS_CLASSE_V_00265",
+    "OBS_CLASSE_V_00266",
+    "OBS_CLASSE_V_00267",
+    "OBS_CLASSE_V_00268",
+    "OBS_CLASSE_V_00269",
+    "OBS_CLASSE_V_00270"
+  ],
+  "promoted_relation_ids": [],
+  "resolved_current_anomaly_ids": [
+    "ANO_CLASSE_V_0001",
+    "ANO_CLASSE_V_0002",
+    "ANO_CLASSE_V_0003",
+    "ANO_CLASSE_V_0004"
+  ],
+  "open_current_anomaly_count": 84,
+  "treated_proposal_ids": [
+    "PROP_CLASSE_V_0001",
+    "PROP_CLASSE_V_0002",
+    "PROP_CLASSE_V_0003",
+    "PROP_CLASSE_V_0004"
+  ],
+  "historical_captures_modified": false,
+  "autonomous_ai_validation": false
+}
