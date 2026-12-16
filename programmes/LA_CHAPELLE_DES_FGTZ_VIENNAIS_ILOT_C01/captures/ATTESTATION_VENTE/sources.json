@@ -1,0 +1,17 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "ATTESTATION_VENTE",
+  "sources": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "filename": "Attestation sans prix VTE SNC SUD CHAPELLE_AIGUILLON.pdf",
+      "document_type": "Attestation notariale de vente sans prix",
+      "document_date": "2025-12-15",
+      "sha256": "bdf40b95dfbd38a8d347395a02ce0e84812a539a5ee05e5146919bb1e299933e",
+      "page_count": 2,
+      "comment": "Lecture visuelle des deux pages numérisées. Acte reçu par Maître Richard LEVIONNOIS le 15 décembre 2025, attestation datée et signée le même jour."
+    }
+  ]
+}

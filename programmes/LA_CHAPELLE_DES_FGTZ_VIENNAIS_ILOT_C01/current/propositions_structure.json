@@ -1,4 +1,24 @@
 {
   "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
-  "proposals": []
+  "proposals": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "proposal_id": "PROP_ATTESTATION_VENTE_0001",
+      "operation": "AJOUT",
+      "qualification_status": "IDENTIFIEE",
+      "object_id": "PAR_AM_362",
+      "object_type": "PAR",
+      "from_parent_object_id": null,
+      "to_parent_object_id": "FON",
+      "source_anchor": "PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0001",
+      "description": "Ajouter la parcelle cadastrale AM 362 au foncier du programme après validation humaine.",
+      "evidence": "PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.",
+      "confidence_score": 100,
+      "resolution_status": "A_TRAITER",
+      "decision_history": []
+    }
+  ]
 }

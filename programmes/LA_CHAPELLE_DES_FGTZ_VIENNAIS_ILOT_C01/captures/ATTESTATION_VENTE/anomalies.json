@@ -1,0 +1,57 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "ATTESTATION_VENTE",
+  "anomalies": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0001",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_362",
+      "proposed_object_type": "PAR",
+      "source_reference": "PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.",
+      "description": "La parcelle AM 362 est explicitement identifiée dans l’attestation mais aucun PAR ne figure dans STR-001 ni dans une STR historique. Candidat conservé hors CURRENT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "proposal_ids": [
+        "PROP_ATTESTATION_VENTE_0001"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0002",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PAR_AM_362",
+      "source_reference": "PDF p. 1 — Il est précisé que l’ACQUEREUR pourra construire sur cette parcelle une surface de plancher de 2664 m² maximum.",
+      "description": "Le plafond de surface de plancher constructible ne correspond à aucun attribut canonique de PAR ou FON. Ne pas confondre avec la surface construite ou cadastrale.",
+      "documentary_value": {
+        "surface_plancher_maximale": 2664,
+        "unit": "m²"
+      },
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0003",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PAR_AM_362",
+      "source_reference": "PDF p. 1 — Identification des biens et propriété jouissance ; en-tête dossier 1008332 /RL /JG.",
+      "description": "Adresse du terrain, identité de l’acquéreur en tant que propriétaire, date de jouissance et absence de location ou occupation à la vente : pas d’attribut canonique exact sur PAR. Le numéro de dossier notarial n’est pas une référence d’acte attestée ; aucun prix ni référence de publicité foncière n’est fourni.",
+      "documentary_values": {
+        "adresse": "11 rue du Petit Marais, 35520 La Chapelle-des-Fougeretz",
+        "acquereur": "SA d’HLM AIGUILLON CONSTRUCTION",
+        "date_jouissance": "2025-12-15",
+        "occupation": "entièrement libre de location ou occupation",
+        "dossier": "1008332 /RL /JG"
+      },
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE"
+    }
+  ]
+}
