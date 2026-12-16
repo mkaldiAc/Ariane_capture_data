@@ -1,0 +1,66 @@
+{
+  "validation_id": "VAL_STR-002",
+  "action": "VALIDER_STRUCTURE",
+  "human_approval": true,
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "source_structure_version": "STR-001",
+  "target_structure_version": "STR-002",
+  "changes": [
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_362",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_ATTESTATION_VENTE_0001"
+      ],
+      "justification": "Parcelle cadastrale AM 362 de 2505 m² identifiée dans l'attestation notariale du 15/12/2025."
+    }
+  ],
+  "ariane_version": "1.5.2",
+  "source_capture_id": "ATTESTATION_VENTE",
+  "source_capture_commit": "bdf036c48cd3f979806e9ff9c5dbe84082a73145",
+  "normative_commit": "3cbc512b66d0eea05b2ed5a81cafa8a5d31c5fe8",
+  "validated_at": "2026-12-16T19:26:57.026Z",
+  "approved_candidate_object_ids": [
+    "PAR_AM_362"
+  ],
+  "requested_changes": [],
+  "applied_changes": [
+    {
+      "operation": "AJOUT",
+      "object_id": "PAR_AM_362",
+      "to_parent_object_id": "FON",
+      "source_proposal_ids": [
+        "PROP_ATTESTATION_VENTE_0001"
+      ],
+      "justification": "Parcelle cadastrale AM 362 de 2505 m² identifiée dans l'attestation notariale du 15/12/2025."
+    }
+  ],
+  "not_applied_changes": [],
+  "validated_object_count": 541,
+  "promoted_to_current": {
+    "sources": 0,
+    "observations": 5,
+    "relations": 1,
+    "anomalies": 0
+  },
+  "promoted_observation_ids": [
+    "OBS_ATTESTATION_VENTE_00005",
+    "OBS_ATTESTATION_VENTE_00006",
+    "OBS_ATTESTATION_VENTE_00007",
+    "OBS_ATTESTATION_VENTE_00008",
+    "OBS_ATTESTATION_VENTE_00009"
+  ],
+  "promoted_relation_ids": [
+    "REL_ATTESTATION_VENTE_0001"
+  ],
+  "resolved_current_anomaly_ids": [
+    "ANO_ATTESTATION_VENTE_0001"
+  ],
+  "open_current_anomaly_count": 47,
+  "treated_proposal_ids": [
+    "PROP_ATTESTATION_VENTE_0001"
+  ],
+  "historical_captures_modified": false,
+  "autonomous_ai_validation": false
+}

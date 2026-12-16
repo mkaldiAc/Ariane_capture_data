@@ -17,8 +17,17 @@
       "description": "Ajouter la parcelle cadastrale AM 362 au foncier du programme après validation humaine.",
       "evidence": "PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.",
       "confidence_score": 100,
-      "resolution_status": "A_TRAITER",
-      "decision_history": []
+      "resolution_status": "TRAITEE",
+      "decision_history": [
+        {
+          "from_status": "A_TRAITER",
+          "to_status": "TRAITEE",
+          "reason": "Parcelle cadastrale AM 362 de 2505 m² identifiée dans l'attestation notariale du 15/12/2025.",
+          "decided_at": "2026-12-16T19:26:57.026Z",
+          "action": "VALIDER_STRUCTURE",
+          "structure_version": "STR-002"
+        }
+      ]
     }
   ]
 }
