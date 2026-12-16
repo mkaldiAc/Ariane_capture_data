@@ -9,10 +9,15 @@
       "structure_version": "PROPOSEE"
     }
   ],
-  "structures": [],
+  "structures": [
+    {
+      "structure_version": "STR-001",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/structures/STR-001"
+    }
+  ],
   "current": {
-    "available": false,
-    "structure_version": null,
-    "path": null
+    "available": true,
+    "structure_version": "STR-001",
+    "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/current"
   }
 }

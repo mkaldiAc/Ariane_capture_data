@@ -1,0 +1,29 @@
+{
+  "validation_id": "VAL_STR-001",
+  "action": "VALIDER_STRUCTURE",
+  "human_approval": true,
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "source_structure_version": "PROPOSEE",
+  "target_structure_version": "STR-001",
+  "ariane_version": "1.5.0",
+  "source_capture_id": "PLAN_MARCHE",
+  "source_capture_commit": "0818368a11f7fcc8c4ee3ed21c6bd07cf4c11601",
+  "normative_commit": "a5e3da4ed3e824080dd1aa7b45215526b99f1b5a",
+  "validated_at": "2026-12-16T16:45:16.555606Z",
+  "approved_candidate_object_ids": [],
+  "requested_changes": [],
+  "changes": [],
+  "applied_changes": [],
+  "not_applied_changes": [],
+  "validated_object_count": 540,
+  "promoted_to_current": {
+    "sources": 1,
+    "observations": 1262,
+    "relations": 20,
+    "anomalies": 17
+  },
+  "resolved_current_anomaly_ids": [],
+  "open_current_anomaly_count": 17,
+  "historical_captures_modified": false,
+  "autonomous_ai_validation": false
+}
