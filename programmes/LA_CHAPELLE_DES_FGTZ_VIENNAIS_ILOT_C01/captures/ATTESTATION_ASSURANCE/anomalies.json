@@ -1,0 +1,90 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "ATTESTATION_ASSURANCE",
+  "anomalies": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0001",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 37–41",
+      "description": "SAS CDLP : attestation d’assurance des économistes, L’Auxiliaire, validité 01/01/2025–31/12/2025. Aucun attribut canonique spécifique pour l’assurance de l’économiste ; ne pas assimiler à l’assurance MOEX.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0002",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 64–69",
+      "description": "ECR ENVIRONNEMENT GROUPE : SMABTP, attestation de responsabilité professionnelle, période 01/01/2025–31/12/2025 ; missions géotechniques et environnementales. Pas d’attribut canonique d’assurance BET géotechnique/environnement.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0003",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 110–111",
+      "description": "SARL COBATI RENNES : Abeille IARD & Santé, RC professionnelle de coordination SPS, 01/01/2025–31/12/2025. Pas d’attribut assurance SPS.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0004",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 157–158",
+      "description": "SAS APAVE : AXA France IARD, RC entreprise, 01/01/2025–31/12/2025. APAVE identifiée comme AMO HQE dans CCTP, pas comme contrôleur technique du programme ; pas d’attribut assurance AMO HQE.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0005",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 1–158",
+      "description": "Attestations générales des intervenants et entreprises, sans désignation explicite de l’opération CAMELIA / BUCOLIA ni date d’ouverture du chantier. Les assureurs et périodes sont documentés, mais la couverture effective de ce chantier (périmètre, date d’ouverture, seuils et conditions) ne peut pas être vérifiée à partir de ce jeu et des observations consolidées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0006",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 70–77",
+      "description": "FRANGEUL : période documentée du 01/09/2024 au 01/09/2025 ; absence d’attestation renouvelée dans le jeu. Ne pas conclure à l’absence de couverture ; date d’ouverture du chantier non démontrée.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0007",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 100–109",
+      "description": "JOURDANIERE NATURE SARL : période documentée du 01/01/2025 au 30/06/2025 ; absence d’attestation renouvelée dans ce jeu. Ne pas conclure à l’absence de couverture.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    }
+  ]
+}

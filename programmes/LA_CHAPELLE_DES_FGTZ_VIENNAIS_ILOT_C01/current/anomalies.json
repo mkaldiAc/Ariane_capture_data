@@ -1,72 +1,1643 @@
 {
   "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
   "anomalies": [
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0001","anomaly_type":"SOURCE_AMBIGUE","description":"Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.","object_id":"EXP_B_01_21_46","source_reference":"PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.81 m² (centre du texte de surface x=1501.8, y=1813.1 points PDF, origine haut gauche)","confidence_score":82,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0002","anomaly_type":"SOURCE_AMBIGUE","description":"Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.","object_id":"EXP_B_16_21_121","source_reference":"PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.97 m² (centre du texte de surface x=877.8, y=268.4 points PDF, origine haut gauche)","confidence_score":82,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0003","anomaly_type":"SOURCE_AMBIGUE","description":"Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.","object_id":"EXP_B_11_21_119","source_reference":"PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.88 m² (centre du texte de surface x=1711.7, y=267.4 points PDF, origine haut gauche)","confidence_score":82,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0004","anomaly_type":"SOURCE_AMBIGUE","description":"Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.","object_id":"EXP_B_26_22_59","source_reference":"PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – JARDIN D'HIVER – 6.97 m² (centre du texte de surface x=622.0, y=1840.8 points PDF, origine haut gauche)","confidence_score":82,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0005","anomaly_type":"SOURCE_AMBIGUE","description":"Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.","object_id":"EXP_B_21_22_55","source_reference":"PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – JARDIN D'HIVER – 6.37 m² (centre du texte de surface x=1717.0, y=1840.8 points PDF, origine haut gauche)","confidence_score":82,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0006","anomaly_type":"SOURCE_AMBIGUE","description":"Les numéros « LOT 130 » à « LOT 134 » sont des repères du lotissement, sans références cadastrales vérifiables. Aucune parcelle cadastrale ni relation IMPLANTE_SUR n’est créée.","object_id":"FON","source_reference":"PDF p. 54 / MAR 16 – Maisons plan masse – Limite de propriété et mentions LOT 130 à LOT 134","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0007","anomaly_type":"RATTACHEMENT_AMBIGU","description":"Le parking est proposé comme bâtiment de stationnement distinct : ouvrage enterré d’un seul tenant sous A et le cœur d’îlot, avec liaisons aux bâtiments. L’organisation patrimoniale définitive et les limites physiques exactes à arbitrer.","object_id":"BAT_SS","source_reference":"PDF p. 14 / MAR 2 – Parking R-1 – Plan PARKING R-1 et limite d’emprise BATIMENT B ; p.13 limite parking","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0008","anomaly_type":"RATTACHEMENT_AMBIGU","description":"Les celliers collectifs portent uniquement une typologie (CELLIER T4/T5/T3/T2), aucune désignation individuelle de logement affectataire. Pas de relation AFFECTE_A spéculative.","object_id":"RES","source_reference":"PDF p. 15 / MAR 3 – BAT.A niveaux 0-1 – Celliers collectifs A RDC p.15 et B sur p.21–22","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0009","anomaly_type":"ATTRIBUT_NON_CAPTABLE","description":"Aucune affectation individualisée des places P01 à P37 n’est démontrée : numérotation des places distincte de celle des logements.","object_id":"ZSI_SS","source_reference":"PDF p. 14 / MAR 2 – Parking R-1 – Places P01–P31 ; P32–P37 p.13","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0010","anomaly_type":"ATTRIBUT_NON_CAPTABLE","description":"Les surfaces inscrites dans les pièces ne sont pas un tableau certifié de surface habitable par logement ; inclusion des placards, sous-pentes et jardins d’hiver non démontrée. Pas de conversion arbitraire en SHAB.","object_id":"RES","source_reference":"PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – Plans MAR 3, 4, 9, 10 et 17 ; surfaces et zones hachurées sous pente","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0011","anomaly_type":"ATTRIBUT_NON_CAPTABLE","description":"PL elec tarif jaune : placard de 1.00 m², pas de local technique distinct démontré ; surface LTE non canonique.","object_id":"ZSI_SS","source_reference":"PDF p. 14 / MAR 2 – Parking R-1 – PL elec tarif jaune – 1.00 m² (centre du texte de surface x=1767.4, y=470.4 points PDF, origine haut gauche)","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0012","anomaly_type":"ATTRIBUT_NON_CAPTABLE","description":"Les plans comportent des surfaces de locaux techniques mais le catalogue ne prévoit pas d’attribut de surface LTE ; valeurs conservées dans les ancres de structure.","object_id":"RES","source_reference":"PDF p. 14 / MAR 2 – Parking R-1 – ECS 19.76 m² ; fibre 9.04 m² ; sous-stations et CTA p.15/21","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0013","anomaly_type":"SOURCE_AMBIGUE","description":"TRI 1 m² repéré pour chacune des maisons ; caractère fermé d’un local poubelles non démontré. Les conteneurs enterrés à l’extérieur de la limite collective ne sont pas constitués en LPO.","object_id":"RES","source_reference":"PDF p. 54 / MAR 16 – Maisons plan masse – TRI 1 m² ; p.13 conteneurs enterrés / PAV OM","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0014","anomaly_type":"SOURCE_AMBIGUE","description":"Les lots VRD, électricité et CVC sont des plans de projet/marché et non des plans de récolement. Aucune donnée non explicitement démontrée sur le matériel installé ou ses performances.","object_id":"PRG","source_reference":"PDF p. 6 – Plans EQSCVC novembre 2025 et MAR décembre 2025","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0015","anomaly_type":"SOURCE_AMBIGUE","description":"La légende MAR 16 nomme un local vélo sous carport avec un emplacement vélo de 1,5 m² ; MAR 17 désigne le même volume physique comme rangement extérieur. Un seul objet LVE proposé par maison, surface totale du rangement mesurée sur MAR 17, pas d’addition ni de double objet.","object_id":"RES","source_reference":"PDF p. 54 / MAR 16 – Maisons plan masse – Légende local vélo sous carport ; p.55 Rgt ext. et pictogramme vélo","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0016","anomaly_type":"SOURCE_AMBIGUE","description":"Quatre aires voiture de largeur 2,80 m sont dessinées à côté des quatre carports ; véhicules illustrés sur les maisons 02 et 04. Les quatre aires sont proposées comme places découvertes en complément des carports, à confirmer lors de la validation.","object_id":"ZSE_MAISONS","source_reference":"PDF p. 54 / MAR 16 – Maisons plan masse – Accès voitures et carports des quatre maisons","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"PLAN_MARCHE","source_id":"SRC_PLAN_MARCHE","anomaly_id":"ANO_PLAN_MARCHE_0017","anomaly_type":"ATTRIBUT_NON_CAPTABLE","description":"La capacité des locaux vélos collectifs (20 + 6 vélos en A, 35 vélos en B) est textuellement indiquée mais aucun attribut canonique de capacité vélo n’est disponible.","object_id":"RES","source_reference":"PDF p. 15 / MAR 3 – BAT.A niveaux 0-1 – 20 vélos / 6 vélos, p.21 35 vélos","confidence_score":null,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0001","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"LOG_B_11","source_reference":"collectif!N33 (Balcon, surface annexe réelle : 18.90) ; F33 : B11","description":"Surface annexe réelle de 18.90 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_11_21_119 : Jardin D'Hiver, EXP_B_11_21_120 : Balcon, EXP_B_11_21_123 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.","confidence_score":95,"resolution_status":"OUVERTE","candidate_object_ids":["EXP_B_11_21_119","EXP_B_11_21_120","EXP_B_11_21_123"],"value_raw":"18.90","column_label":"Balcon"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0002","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"LOG_B_16","source_reference":"collectif!N36 (Balcon, surface annexe réelle : 19.10) ; F36 : B16","description":"Surface annexe réelle de 19.10 classée « Balcon » dans le tableau. La STR comporte 2 espaces extérieurs privatifs (EXP_B_16_21_121 : Jardin D'Hiver, EXP_B_16_21_122 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.","confidence_score":95,"resolution_status":"OUVERTE","candidate_object_ids":["EXP_B_16_21_121","EXP_B_16_21_122"],"value_raw":"19.10","column_label":"Balcon"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0003","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"LOG_B_01","source_reference":"collectif!O40 (Terrasse étanchée, surface annexe réelle : 24.90) ; F40 : B01","description":"Surface annexe réelle de 24.90 classée « Terrasse étanchée » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_01_21_46 : Jardin D'Hiver, EXP_B_01_21_47 : Terrasse, EXP_B_01_21_48 : Terrasse). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.","confidence_score":95,"resolution_status":"OUVERTE","candidate_object_ids":["EXP_B_01_21_46","EXP_B_01_21_47","EXP_B_01_21_48"],"value_raw":"24.90","column_label":"Terrasse étanchée"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0004","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"LOG_B_21","source_reference":"collectif!N41 (Balcon, surface annexe réelle : 17.60) ; F41 : B21","description":"Surface annexe réelle de 17.60 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_21_22_55 : Jardin D'Hiver, EXP_B_21_22_56 : Balcon, EXP_B_21_22_57 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.","confidence_score":95,"resolution_status":"OUVERTE","candidate_object_ids":["EXP_B_21_22_55","EXP_B_21_22_56","EXP_B_21_22_57"],"value_raw":"17.60","column_label":"Balcon"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0005","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"LOG_B_26","source_reference":"collectif!N42 (Balcon, surface annexe réelle : 20.00) ; F42 : B26","description":"Surface annexe réelle de 20.00 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_26_22_58 : Balcon, EXP_B_26_22_59 : Jardin D'Hiver, EXP_B_26_22_60 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.","confidence_score":95,"resolution_status":"OUVERTE","candidate_object_ids":["EXP_B_26_22_58","EXP_B_26_22_59","EXP_B_26_22_60"],"value_raw":"20.00","column_label":"Balcon"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0006","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":null,"source_reference":"collectif!B7:B43","description":"Typologie LU (L 0 à L 5) : codification distincte de la typologie physique, sans attribut dédié ni règle de conversion normative. Les typologies physiques C ont été captées.","confidence_score":95,"resolution_status":"OUVERTE","documentary_values":[{"object_id":"LOG_A_03","cell":"B7","value":"L 0"},{"object_id":"LOG_A_33","cell":"B8","value":"L 1"},{"object_id":"LOG_A_02","cell":"B9","value":"L 2"},{"object_id":"LOG_A_13","cell":"B10","value":"L 2"},{"object_id":"LOG_A_14","cell":"B11","value":"L 2"},{"object_id":"LOG_A_23","cell":"B12","value":"L 2"},{"object_id":"LOG_A_24","cell":"B13","value":"L 2"},{"object_id":"LOG_A_11","cell":"B14","value":"L 3"},{"object_id":"LOG_A_16","cell":"B15","value":"L 3"},{"object_id":"LOG_A_21","cell":"B16","value":"L 3"},{"object_id":"LOG_A_26","cell":"B17","value":"L 3"},{"object_id":"LOG_A_31","cell":"B18","value":"L 3"},{"object_id":"LOG_A_35","cell":"B19","value":"L 3"},{"object_id":"LOG_A_01","cell":"B20","value":"L 4"},{"object_id":"LOG_A_04","cell":"B21","value":"L 4"},{"object_id":"LOG_A_12","cell":"B22","value":"L 4"},{"object_id":"LOG_A_15","cell":"B23","value":"L 4"},{"object_id":"LOG_A_22","cell":"B24","value":"L 4"},{"object_id":"LOG_A_25","cell":"B25","value":"L 4"},{"object_id":"LOG_A_32","cell":"B26","value":"L 4"},{"object_id":"LOG_A_34","cell":"B27","value":"L 4"},{"object_id":"LOG_B_02","cell":"B28","value":"L 2"},{"object_id":"LOG_B_03","cell":"B29","value":"L 2"},{"object_id":"LOG_B_13","cell":"B30","value":"L 2"},{"object_id":"LOG_B_14","cell":"B31","value":"L 2"},{"object_id":"LOG_B_04","cell":"B32","value":"L 3"},{"object_id":"LOG_B_11","cell":"B33","value":"L 3"},{"object_id":"LOG_B_12","cell":"B34","value":"L 3"},{"object_id":"LOG_B_15","cell":"B35","value":"L 3"},{"object_id":"LOG_B_16","cell":"B36","value":"L 3"},{"object_id":"LOG_B_23","cell":"B37","value":"L 4"},{"object_id":"LOG_B_24","cell":"B38","value":"L 4"},{"object_id":"LOG_B_22","cell":"B39","value":"L 4"},{"object_id":"LOG_B_01","cell":"B40","value":"L 5"},{"object_id":"LOG_B_21","cell":"B41","value":"L 5"},{"object_id":"LOG_B_26","cell":"B42","value":"L 5"},{"object_id":"LOG_B_25","cell":"B43","value":"L 5"}]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0007","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":null,"source_reference":"collectif!T7:W43","description":"Surfaces annexes plafonnées (balcon, terrasse étanchée, autres, total) : le catalogue ne prévoit pas d’attribut de surface annexe plafonnée. Le total de surface utile du logement n’est pas indiqué et aucune règle normative de calcul ne permet de le produire à partir de ces colonnes.","confidence_score":95,"resolution_status":"OUVERTE","documentary_values":[{"object_id":"LOG_A_03","cells":"T7:W7","Balcon":0,"Terrasse étanchée":6.1,"Autres":0,"Total":6.1},{"object_id":"LOG_A_33","cells":"T8:W8","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_02","cells":"T9:W9","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_A_13","cells":"T10:W10","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_14","cells":"T11:W11","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_23","cells":"T12:W12","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_24","cells":"T13:W13","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_11","cells":"T14:W14","Balcon":7.3,"Terrasse étanchée":0,"Autres":0,"Total":7.3},{"object_id":"LOG_A_16","cells":"T15:W15","Balcon":7.7,"Terrasse étanchée":0,"Autres":0,"Total":7.7},{"object_id":"LOG_A_21","cells":"T16:W16","Balcon":7.4,"Terrasse étanchée":0,"Autres":0,"Total":7.4},{"object_id":"LOG_A_26","cells":"T17:W17","Balcon":7.6,"Terrasse étanchée":0,"Autres":0,"Total":7.6},{"object_id":"LOG_A_31","cells":"T18:W18","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_35","cells":"T19:W19","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_01","cells":"T20:W20","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_A_04","cells":"T21:W21","Balcon":0,"Terrasse étanchée":8.6,"Autres":0,"Total":8.6},{"object_id":"LOG_A_12","cells":"T22:W22","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_15","cells":"T23:W23","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_22","cells":"T24:W24","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_25","cells":"T25:W25","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_32","cells":"T26:W26","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_A_34","cells":"T27:W27","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_02","cells":"T28:W28","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_B_03","cells":"T29:W29","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_B_13","cells":"T30:W30","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_14","cells":"T31:W31","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_04","cells":"T32:W32","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_B_11","cells":"T33:W33","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_12","cells":"T34:W34","Balcon":7.5,"Terrasse étanchée":0,"Autres":0,"Total":7.5},{"object_id":"LOG_B_15","cells":"T35:W35","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_16","cells":"T36:W36","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_23","cells":"T37:W37","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_24","cells":"T38:W38","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_22","cells":"T39:W39","Balcon":7.36,"Terrasse étanchée":0,"Autres":0,"Total":7.36},{"object_id":"LOG_B_01","cells":"T40:W40","Balcon":0,"Terrasse étanchée":9,"Autres":0,"Total":9},{"object_id":"LOG_B_21","cells":"T41:W41","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_26","cells":"T42:W42","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9},{"object_id":"LOG_B_25","cells":"T43:W43","Balcon":9,"Terrasse étanchée":0,"Autres":0,"Total":9}]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0008","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":null,"source_reference":"maisons!E3:K6","description":"Orientation E-O, absence d’ascenseur dans la colonne Asc. au niveau du logement, niveau RDC et quantité de stationnement extérieur (2 par maison) : aucune correspondance attributaire exacte sur LOG pour ces colonnes. Aucun CAG n’est identifié par le tableau pour la présence d’ascenseur, et aucun emplacement n’est nommé individuellement pour une nouvelle relation AFFECTE_A. Le nombre de places est compatible avec les huit PST validés de ZSE_MAISONS. Le suffixe D des typologies T4D/T5D n’est pas défini dans le document : désignation de type conservée telle quelle, sans inférer une configuration de niveaux.","confidence_score":95,"resolution_status":"OUVERTE","documentary_values":[{"object_id":"LOG_M_01","cells":"E3:K3","orientation":"E-O","ascenseur":"Non","niveau":"RDC","type":"T4D","park_ext":2},{"object_id":"LOG_M_02","cells":"E4:K4","orientation":"E-O","ascenseur":"Non","niveau":"RDC","type":"T4D","park_ext":2},{"object_id":"LOG_M_03","cells":"E5:K5","orientation":"E-O","ascenseur":"Non","niveau":"RDC","type":"T4D","park_ext":2},{"object_id":"LOG_M_04","cells":"E6:K6","orientation":"E-O","ascenseur":"Non","niveau":"RDC","type":"T5D","park_ext":2}]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"TABLEAU_SURFACE","source_id":"SRC_TABLEAU_SURFACE","anomaly_id":"ANO_TABLEAU_SURFACE_0009","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":null,"source_reference":"collectif!G68:W68","description":"Totaux de la feuille (surface habitable : 2445,20 ; annexes réelles : 417,06 ; annexes plafonnées : 320,56) agrégés sur plusieurs logements : aucun attribut de surface habitable totale ou de surface annexe totale sur BAT/RES ni de surface annexe plafonnée. Les surfaces individuelles rattachables sont captées séparément.","confidence_score":95,"resolution_status":"OUVERTE","documentary_values":{"surface_habitable":2445.2,"surface_annexe_reelle":417.06,"surface_annexe_plafonnee":320.56}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0001","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 01 — TERRASSEMENT VRD — GENDROT TP","description":"L’entreprise GENDROT TP est identifiée pour le lot 01 TERRASSEMENT VRD à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_terrassement et entreprise_vrd à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"01","lot_label":"TERRASSEMENT VRD","company_raw":"GENDROT TP","possible_attribute_ids":["entreprise_terrassement","entreprise_vrd"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0002","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 02 — GROS OEUVRE — CCE","description":"L’entreprise CCE est identifiée pour le lot 02 GROS OEUVRE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_go à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"02","lot_label":"GROS OEUVRE","company_raw":"CCE","possible_attribute_ids":["entreprise_go"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0003","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 03 — CHARPENTE BARDAGE — CMCO","description":"L’entreprise CMCO est identifiée pour le lot 03 CHARPENTE BARDAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_charpente à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"03","lot_label":"CHARPENTE BARDAGE","company_raw":"CMCO","possible_attribute_ids":["entreprise_charpente"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0004","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 04 — RAVALEMENT ITE — IMR","description":"L’entreprise IMR est identifiée pour le lot 04 RAVALEMENT ITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ravalement à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"04","lot_label":"RAVALEMENT ITE","company_raw":"IMR","possible_attribute_ids":["entreprise_ravalement"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0005","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 05 — COUVERTURE — CMCO","description":"L’entreprise CMCO est identifiée pour le lot 05 COUVERTURE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_couverture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"05","lot_label":"COUVERTURE","company_raw":"CMCO","possible_attribute_ids":["entreprise_couverture"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0006","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 06 — ETANCHEITE — SOPREMA","description":"L’entreprise SOPREMA est identifiée pour le lot 06 ETANCHEITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_etancheite à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"06","lot_label":"ETANCHEITE","company_raw":"SOPREMA","possible_attribute_ids":["entreprise_etancheite"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0007","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 07 — MEN EXTERIEURES — RENAULT","description":"L’entreprise RENAULT est identifiée pour le lot 07 MEN EXTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_exterieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"07","lot_label":"MEN EXTERIEURES","company_raw":"RENAULT","possible_attribute_ids":["entreprise_menuiseries_exterieures"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0008","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 08 — PORTE AUTO — ABF35","description":"L’entreprise ABF35 est identifiée pour le lot 08 PORTE AUTO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_porte_automatique à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"08","lot_label":"PORTE AUTO","company_raw":"ABF35","possible_attribute_ids":["entreprise_porte_automatique"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0009","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 09 — SERRURERIE — ARCOM","description":"L’entreprise ARCOM est identifiée pour le lot 09 SERRURERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_serrurerie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"09","lot_label":"SERRURERIE","company_raw":"ARCOM","possible_attribute_ids":["entreprise_serrurerie"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0010","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 10 — MEN INTERIEURES — RENAULT","description":"L’entreprise RENAULT est identifiée pour le lot 10 MEN INTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_interieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"10","lot_label":"MEN INTERIEURES","company_raw":"RENAULT","possible_attribute_ids":["entreprise_menuiseries_interieures"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0011","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 11 — CLOISONS ISOLATION — FRANGEUL","description":"L’entreprise FRANGEUL est identifiée pour le lot 11 CLOISONS ISOLATION à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_cloisons à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"11","lot_label":"CLOISONS ISOLATION","company_raw":"FRANGEUL","possible_attribute_ids":["entreprise_cloisons"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0012","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 12 — REV DE SOLS — CRLC","description":"L’entreprise CRLC est identifiée pour le lot 12 REV DE SOLS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_revetement_sol_faience à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"12","lot_label":"REV DE SOLS","company_raw":"CRLC","possible_attribute_ids":["entreprise_revetement_sol_faience"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0013","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 13 — PEINTURE NETTOYAGE — GUERIN PEINTURES","description":"L’entreprise GUERIN PEINTURES est identifiée pour le lot 13 PEINTURE NETTOYAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_peinture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"13","lot_label":"PEINTURE NETTOYAGE","company_raw":"GUERIN PEINTURES","possible_attribute_ids":["entreprise_peinture"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0014","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 14 — ASCENSEUR — ORONA","description":"L’entreprise ORONA est identifiée pour le lot 14 ASCENSEUR à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ascenseur à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"14","lot_label":"ASCENSEUR","company_raw":"ORONA","possible_attribute_ids":["entreprise_ascenseur"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0015","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 15 — PLOMBERIE — MAHEY","description":"L’entreprise MAHEY est identifiée pour le lot 15 PLOMBERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_plomberie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"15","lot_label":"PLOMBERIE","company_raw":"MAHEY","possible_attribute_ids":["entreprise_plomberie"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0016","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 16 — CFO — BERNARD Electricté","description":"L’entreprise BERNARD Electricté est identifiée pour le lot 16 CFO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfo à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"16","lot_label":"CFO","company_raw":"BERNARD Electricté","possible_attribute_ids":["entreprise_electricite_cfo"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0017","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 17 — CFA — SYGMATEL","description":"L’entreprise SYGMATEL est identifiée pour le lot 17 CFA à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfa à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"17","lot_label":"CFA","company_raw":"SYGMATEL","possible_attribute_ids":["entreprise_electricite_cfa"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0018","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":null,"source_reference":"PDF p. 2, tableau Lots et Entreprises, lot 18 — ESPACES VERTS — JOURDANIERE NAT","description":"L’entreprise JOURDANIERE NAT est identifiée pour le lot 18 ESPACES VERTS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_espaces_verts à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.","confidence_score":100,"resolution_status":"OUVERTE","documentary_value":{"lot_id":"18","lot_label":"ESPACES VERTS","company_raw":"JOURDANIERE NAT","possible_attribute_ids":["entreprise_espaces_verts"]}},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"LISTING_ENTREPRISES","source_id":"SRC_LISTING_ENTREPRISES","anomaly_id":"ANO_LISTING_ENTREPRISES_0019","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":null,"source_reference":"PDF p. 1, lignes Facilitateur insertion et Concessionnaire","description":"Le catalogue ne propose pas d’attribut canonique dédié pour ces rôles. La liste ne démontre ni les identifiants de points de livraison ni les relations de desserte physique.","confidence_score":100,"resolution_status":"OUVERTE","documentary_values":[{"role":"FACILITATEUR INSERTION","company":"ATOUT CLAUSES"},{"role":"AEP","company":"EDBR"},{"role":"ELECTRICITE","company":"ENEDIS"},{"role":"TELECOM","company":"SOLUTEL"}]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"ATTESTATION_VENTE","source_id":"SRC_ATTESTATION_VENTE","anomaly_id":"ANO_ATTESTATION_VENTE_0001","anomaly_type":"OBJET_STRUCTURE_ABSENT","object_id":"PAR_AM_362","proposed_object_type":"PAR","source_reference":"PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.","description":"La parcelle AM 362 est explicitement identifiée dans l’attestation mais aucun PAR ne figure dans STR-001 ni dans une STR historique. Candidat conservé hors CURRENT.","confidence_score":100,"resolution_status":"RESOLUE","proposal_ids":["PROP_ATTESTATION_VENTE_0001"],"resolved_by_structure_version":"STR-002"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"ATTESTATION_VENTE","source_id":"SRC_ATTESTATION_VENTE","anomaly_id":"ANO_ATTESTATION_VENTE_0002","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":"PAR_AM_362","source_reference":"PDF p. 1 — Il est précisé que l’ACQUEREUR pourra construire sur cette parcelle une surface de plancher de 2664 m² maximum.","description":"Le plafond de surface de plancher constructible ne correspond à aucun attribut canonique de PAR ou FON. Ne pas confondre avec la surface construite ou cadastrale.","documentary_value":{"surface_plancher_maximale":2664,"unit":"m²"},"confidence_score":100,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"ATTESTATION_VENTE","source_id":"SRC_ATTESTATION_VENTE","anomaly_id":"ANO_ATTESTATION_VENTE_0003","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":"PAR_AM_362","source_reference":"PDF p. 1 — Identification des biens et propriété jouissance ; en-tête dossier 1008332 /RL /JG.","description":"Adresse du terrain, identité de l’acquéreur en tant que propriétaire, date de jouissance et absence de location ou occupation à la vente : pas d’attribut canonique exact sur PAR. Le numéro de dossier notarial n’est pas une référence d’acte attestée ; aucun prix ni référence de publicité foncière n’est fourni.","documentary_values":{"adresse":"11 rue du Petit Marais, 35520 La Chapelle-des-Fougeretz","acquereur":"SA d’HLM AIGUILLON CONSTRUCTION","date_jouissance":"2025-12-15","occupation":"entièrement libre de location ou occupation","dossier":"1008332 /RL /JG"},"confidence_score":100,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0001","anomaly_type":"SOURCE_AMBIGUE","object_id":"PRG","source_reference":"PDF p. 280 — 0.1.8.5 Bureau d'études thermiques, adresse ZA La Touche, courriel @tyeco2.com","description":"Le nom du BET thermique n'est pas imprimé dans la rubrique ; ne pas déduire une raison sociale du domaine du courriel.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0002","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":"PRG","source_reference":"PDF p. 280 — 0.1.11 AMO HQE APAVE ; 0.1.12 ECR ENVIRONNEMENT ; 0.1.13 ACOUSTIBEL","description":"AMO HQE, BET géotechnique et acoustique : aucun attribut canonique spécifique ; conserver les intervenants en anomalie.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0003","anomaly_type":"AUTRE","object_id":"RES","source_reference":"PDF p. 123, 124, 190 — 1-8-1 Production d’eau chaude individuelle dans chaque logement par chaudière ; 1-8-3 ECS collective ; 3-1-1 PAC pour les 37 logements","description":"Contradiction interne : le descriptif générique p.123 évoque une chaudière individuelle, mais le chapitre détaillé prévoit l’ECS collective par PAC pour 37 logements. Ne pas assimiler cette contradiction à un changement structurel.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0004","anomaly_type":"AUTRE","object_id":"LTE_SS_ECS","source_reference":"PDF p. 192, 194, 195 — 3-2 — préparateur ECS 2000 litres, local fermé RdC ; 3-8-1 — préparateur local sous-sol, 1730 Litres","description":"Incohérence de capacité et de localisation dans le CCTP ; les observations sont conservées sans choisir une valeur de référence.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0005","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"BAT_A","source_reference":"PDF p. 190, 192, 193 — 3-1-1 PAC collective ECS dans local ventilé RdC ; 3-1-3 1 unité dans local technique RdC ; 3-6 1 disconnecteur NF DN15","description":"Deux locaux SS/PAC existent au RdC du bâtiment A. La prescription d’une PAC dédiée à l’ECS des 37 logements et d’un disconnecteur ne permet pas de choisir le local exact. Attribut chauffage collectif ne convient pas à la PAC exclusivement ECS.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0006","anomaly_type":"AUTRE","object_id":"CAG_B","source_reference":"PDF p. 32-33, 405, 492 — Lot 16 tableau de répartition B R+1/R+2 : ascenseur ; lot 6 p.405 : pas d’ascenseur ; lot 11 p.492 : sans ascenseur","description":"Contradiction documentaire interne sur la présence d’ascenseur en bâtiment B. Pas d’ajout de cage : le CAG_B existe, l’ascenseur est attributaire.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0007","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"RES","source_reference":"PDF p. 56 — 1-4 — dans chaque logement d’un ou deux détecteurs incendie autonome avertisseur de fumée (suivant plans)","description":"Nombre exact de DAAF non individualisé ; le CCTP fixe 1 ou 2 selon plan. Ne pas choisir arbitrairement 1 ou 2.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0008","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"RES","source_reference":"PDF p. 51 — 1-2-2-5-1 — antennes en combles si signal le permet, à défaut en pignon","description":"Nombre d’antennes en toiture non démontré : implantation conditionnelle et quantités non précisées.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0009","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"RES","source_reference":"PDF p. 476 — 10.6.3 — boîtes aux lettres groupées dans les halls A et B, suivant plans","description":"Le nombre de boîtes collectives n’est pas indiqué, le nombre de logements ne démontre pas à lui seul le nombre de boîtes.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0010","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"BAT_B","source_reference":"PDF p. 164 — 2-1-1 — baignoires B tableau RDC 2 / R+1 3 / R+2 1 / R+3 5, total 11","description":"B comporte RDC, R+1 et R+2 uniquement ; tableau de baignoires incohérent sur les niveaux hauts. Total 11 conforme au nombre de SDB mais ne permet pas d’attribuer sans arbitrage les 6 baignoires restantes.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0011","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"RES","source_reference":"PDF p. 164-167 — 2-1-1 à 2-1-7 — quantités indicatives suivant plans, receveurs à poser sans objet","description":"Autres SDE de la structure au-delà des huit douches explicitement localisées : nomenclature des receveurs ambiguë. Aucun zéro déduit.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0012","anomaly_type":"AUTRE","object_id":"BAT_B","source_reference":"PDF p. 171 — 2-1-15 — WC standard B : 2 / 6 / 6 / 5 par niveaux, total 19","description":"Répartition du tableau WC bâtiment B mentionnant R+3 alors que le bâtiment validé s’arrête à R+2 ; les quantités de WC standard ne permettent pas d’identifier chaque WC par modèle.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0013","anomaly_type":"OBJET_STRUCTURE_ABSENT","object_id":"LTE_B_GAINES_R2_CCTP","source_reference":"PDF p. 33, 270, 433 — Bâtiment B R+2 : 1 local gaines concessionnaires; tableau finitions : Local gaines palières; nomenclature portes R+2 local gaines palières","description":"Local gaines palières R+2 du B démontré par trois rubriques. Absent de STR-002 et STR-001 ; parent palier/couloir R+2.","confidence_score":99,"resolution_status":"OUVERTE","proposed_object_type":"LTE","proposal_ids":["PROP_CCTP_0001"]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0014","anomaly_type":"INCOHERENCE_STRUCTURE","object_id":"BAT_A","source_reference":"PDF p. 32, 269, 432 — Bâtiment A 3ème étage : 2 celliers ; tableau finitions R+3 celliers privatifs sur couloir ; nomenclature portes R+3 celliers privatifs sur couloir","description":"Deux celliers privatifs R+3 décrits ; aucun DEP sous CIR_A_R3 dans STR-002. Les deux rangements extérieurs A sont au R+1 et ne peuvent être assimilés. Identités individuelles à qualifier.","confidence_score":95,"resolution_status":"OUVERTE","documentary_count":2,"validated_count":0,"proposal_ids":["PROP_CCTP_0002"]},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0015","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"BAT_SS","source_reference":"PDF p. 31, 269, 432 — Sous-sol : 1 placard IRVE, 1 placard tarif jaune ECS, 1 placard SG ; tableaux placards techniques","description":"Placards et façades de gaines non nécessairement locaux techniques autonomes. Ne pas créer de LTE sans volume physique démontré.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0016","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"BAT_B","source_reference":"PDF p. 170-171, 270 — WC standard locaux communs bâtiment B : 1 ; tableau finitions local ménage avec vidoir","description":"Un WC du local commun est prévu sans local WC autonome identifié ni emplacement précis. Ne pas créer une pièce ou un local à partir d’un appareil.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0017","anomaly_type":"ATTRIBUT_NON_CAPTABLE","object_id":"RES","source_reference":"PDF p. 276 — 0.1.1 et 0.1.2 — 37 logements locatifs, 4 maisons BRS, perméabilité à l’air, acoustique","description":"Les objectifs chiffrés de perméabilité et les performances détaillées ne disposent pas d’attributs canoniques dédiés dans le catalogue.","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0018","anomaly_type":"RATTACHEMENT_AMBIGU","object_id":"RES","source_reference":"PDF p. 403, 405 — 6.2.4 — terrasses RDC A/B sur parking, terrasse logement 16 ; 6.2.5.3 — terrasses hors emprise sous-sol et balcons non étanchés","description":"Étanchéité rattachable seulement après identification précise de l’emprise parking et du logement 16 (A ou B).","confidence_score":95,"resolution_status":"OUVERTE"},
-    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","anomaly_id":"ANO_CCTP_0019","anomaly_type":"AUTRE","object_id":"LTE_B_CTA","source_reference":"PDF p. 92, 218 — Lot 15 p.92 local CTA en combles ; lot 14 p.218 local technique situé au RdC du bâtiment B","description":"Localisation CTA contradictoire à l’intérieur du même dossier ; pas de déplacement de LTE_B_CTA.","confidence_score":95,"resolution_status":"OUVERTE"}
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0001",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.",
+      "object_id": "EXP_B_01_21_46",
+      "source_reference": "PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.81 m² (centre du texte de surface x=1501.8, y=1813.1 points PDF, origine haut gauche)",
+      "confidence_score": 82,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0002",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.",
+      "object_id": "EXP_B_16_21_121",
+      "source_reference": "PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.97 m² (centre du texte de surface x=877.8, y=268.4 points PDF, origine haut gauche)",
+      "confidence_score": 82,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0003",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.",
+      "object_id": "EXP_B_11_21_119",
+      "source_reference": "PDF p. 21 / MAR 9 – BAT.B niveaux 0-1 – JARDIN D'HIVER – 6.88 m² (centre du texte de surface x=1711.7, y=267.4 points PDF, origine haut gauche)",
+      "confidence_score": 82,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0004",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.",
+      "object_id": "EXP_B_26_22_59",
+      "source_reference": "PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – JARDIN D'HIVER – 6.97 m² (centre du texte de surface x=622.0, y=1840.8 points PDF, origine haut gauche)",
+      "confidence_score": 82,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0005",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Jardin d’hiver accolé au balcon/à la terrasse, proposé comme espace privatif ; caractère clos et inclusion éventuelle dans la surface habitable à confirmer.",
+      "object_id": "EXP_B_21_22_55",
+      "source_reference": "PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – JARDIN D'HIVER – 6.37 m² (centre du texte de surface x=1717.0, y=1840.8 points PDF, origine haut gauche)",
+      "confidence_score": 82,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0006",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Les numéros « LOT 130 » à « LOT 134 » sont des repères du lotissement, sans références cadastrales vérifiables. Aucune parcelle cadastrale ni relation IMPLANTE_SUR n’est créée.",
+      "object_id": "FON",
+      "source_reference": "PDF p. 54 / MAR 16 – Maisons plan masse – Limite de propriété et mentions LOT 130 à LOT 134",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0007",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "description": "Le parking est proposé comme bâtiment de stationnement distinct : ouvrage enterré d’un seul tenant sous A et le cœur d’îlot, avec liaisons aux bâtiments. L’organisation patrimoniale définitive et les limites physiques exactes à arbitrer.",
+      "object_id": "BAT_SS",
+      "source_reference": "PDF p. 14 / MAR 2 – Parking R-1 – Plan PARKING R-1 et limite d’emprise BATIMENT B ; p.13 limite parking",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0008",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "description": "Les celliers collectifs portent uniquement une typologie (CELLIER T4/T5/T3/T2), aucune désignation individuelle de logement affectataire. Pas de relation AFFECTE_A spéculative.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 15 / MAR 3 – BAT.A niveaux 0-1 – Celliers collectifs A RDC p.15 et B sur p.21–22",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0009",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "description": "Aucune affectation individualisée des places P01 à P37 n’est démontrée : numérotation des places distincte de celle des logements.",
+      "object_id": "ZSI_SS",
+      "source_reference": "PDF p. 14 / MAR 2 – Parking R-1 – Places P01–P31 ; P32–P37 p.13",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0010",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "description": "Les surfaces inscrites dans les pièces ne sont pas un tableau certifié de surface habitable par logement ; inclusion des placards, sous-pentes et jardins d’hiver non démontrée. Pas de conversion arbitraire en SHAB.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 22 / MAR 10 – BAT.B niveaux 2-3 – Plans MAR 3, 4, 9, 10 et 17 ; surfaces et zones hachurées sous pente",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0011",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "description": "PL elec tarif jaune : placard de 1.00 m², pas de local technique distinct démontré ; surface LTE non canonique.",
+      "object_id": "ZSI_SS",
+      "source_reference": "PDF p. 14 / MAR 2 – Parking R-1 – PL elec tarif jaune – 1.00 m² (centre du texte de surface x=1767.4, y=470.4 points PDF, origine haut gauche)",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0012",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "description": "Les plans comportent des surfaces de locaux techniques mais le catalogue ne prévoit pas d’attribut de surface LTE ; valeurs conservées dans les ancres de structure.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 14 / MAR 2 – Parking R-1 – ECS 19.76 m² ; fibre 9.04 m² ; sous-stations et CTA p.15/21",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0013",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "TRI 1 m² repéré pour chacune des maisons ; caractère fermé d’un local poubelles non démontré. Les conteneurs enterrés à l’extérieur de la limite collective ne sont pas constitués en LPO.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 54 / MAR 16 – Maisons plan masse – TRI 1 m² ; p.13 conteneurs enterrés / PAV OM",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0014",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Les lots VRD, électricité et CVC sont des plans de projet/marché et non des plans de récolement. Aucune donnée non explicitement démontrée sur le matériel installé ou ses performances.",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 6 – Plans EQSCVC novembre 2025 et MAR décembre 2025",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0015",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "La légende MAR 16 nomme un local vélo sous carport avec un emplacement vélo de 1,5 m² ; MAR 17 désigne le même volume physique comme rangement extérieur. Un seul objet LVE proposé par maison, surface totale du rangement mesurée sur MAR 17, pas d’addition ni de double objet.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 54 / MAR 16 – Maisons plan masse – Légende local vélo sous carport ; p.55 Rgt ext. et pictogramme vélo",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0016",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "description": "Quatre aires voiture de largeur 2,80 m sont dessinées à côté des quatre carports ; véhicules illustrés sur les maisons 02 et 04. Les quatre aires sont proposées comme places découvertes en complément des carports, à confirmer lors de la validation.",
+      "object_id": "ZSE_MAISONS",
+      "source_reference": "PDF p. 54 / MAR 16 – Maisons plan masse – Accès voitures et carports des quatre maisons",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "PLAN_MARCHE",
+      "source_id": "SRC_PLAN_MARCHE",
+      "anomaly_id": "ANO_PLAN_MARCHE_0017",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "description": "La capacité des locaux vélos collectifs (20 + 6 vélos en A, 35 vélos en B) est textuellement indiquée mais aucun attribut canonique de capacité vélo n’est disponible.",
+      "object_id": "RES",
+      "source_reference": "PDF p. 15 / MAR 3 – BAT.A niveaux 0-1 – 20 vélos / 6 vélos, p.21 35 vélos",
+      "confidence_score": null,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0001",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_11",
+      "source_reference": "collectif!N33 (Balcon, surface annexe réelle : 18.90) ; F33 : B11",
+      "description": "Surface annexe réelle de 18.90 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_11_21_119 : Jardin D'Hiver, EXP_B_11_21_120 : Balcon, EXP_B_11_21_123 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_11_21_119",
+        "EXP_B_11_21_120",
+        "EXP_B_11_21_123"
+      ],
+      "value_raw": "18.90",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0002",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_16",
+      "source_reference": "collectif!N36 (Balcon, surface annexe réelle : 19.10) ; F36 : B16",
+      "description": "Surface annexe réelle de 19.10 classée « Balcon » dans le tableau. La STR comporte 2 espaces extérieurs privatifs (EXP_B_16_21_121 : Jardin D'Hiver, EXP_B_16_21_122 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_16_21_121",
+        "EXP_B_16_21_122"
+      ],
+      "value_raw": "19.10",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0003",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_01",
+      "source_reference": "collectif!O40 (Terrasse étanchée, surface annexe réelle : 24.90) ; F40 : B01",
+      "description": "Surface annexe réelle de 24.90 classée « Terrasse étanchée » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_01_21_46 : Jardin D'Hiver, EXP_B_01_21_47 : Terrasse, EXP_B_01_21_48 : Terrasse). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_01_21_46",
+        "EXP_B_01_21_47",
+        "EXP_B_01_21_48"
+      ],
+      "value_raw": "24.90",
+      "column_label": "Terrasse étanchée"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0004",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_21",
+      "source_reference": "collectif!N41 (Balcon, surface annexe réelle : 17.60) ; F41 : B21",
+      "description": "Surface annexe réelle de 17.60 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_21_22_55 : Jardin D'Hiver, EXP_B_21_22_56 : Balcon, EXP_B_21_22_57 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_21_22_55",
+        "EXP_B_21_22_56",
+        "EXP_B_21_22_57"
+      ],
+      "value_raw": "17.60",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0005",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_26",
+      "source_reference": "collectif!N42 (Balcon, surface annexe réelle : 20.00) ; F42 : B26",
+      "description": "Surface annexe réelle de 20.00 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_26_22_58 : Balcon, EXP_B_26_22_59 : Jardin D'Hiver, EXP_B_26_22_60 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_26_22_58",
+        "EXP_B_26_22_59",
+        "EXP_B_26_22_60"
+      ],
+      "value_raw": "20.00",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0006",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!B7:B43",
+      "description": "Typologie LU (L 0 à L 5) : codification distincte de la typologie physique, sans attribut dédié ni règle de conversion normative. Les typologies physiques C ont été captées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_A_03",
+          "cell": "B7",
+          "value": "L 0"
+        },
+        {
+          "object_id": "LOG_A_33",
+          "cell": "B8",
+          "value": "L 1"
+        },
+        {
+          "object_id": "LOG_A_02",
+          "cell": "B9",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_13",
+          "cell": "B10",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_14",
+          "cell": "B11",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_23",
+          "cell": "B12",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_24",
+          "cell": "B13",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_11",
+          "cell": "B14",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_16",
+          "cell": "B15",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_21",
+          "cell": "B16",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_26",
+          "cell": "B17",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_31",
+          "cell": "B18",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_35",
+          "cell": "B19",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_01",
+          "cell": "B20",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_04",
+          "cell": "B21",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_12",
+          "cell": "B22",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_15",
+          "cell": "B23",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_22",
+          "cell": "B24",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_25",
+          "cell": "B25",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_32",
+          "cell": "B26",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_34",
+          "cell": "B27",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_02",
+          "cell": "B28",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_03",
+          "cell": "B29",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_13",
+          "cell": "B30",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_14",
+          "cell": "B31",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_04",
+          "cell": "B32",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_11",
+          "cell": "B33",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_12",
+          "cell": "B34",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_15",
+          "cell": "B35",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_16",
+          "cell": "B36",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_23",
+          "cell": "B37",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_24",
+          "cell": "B38",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_22",
+          "cell": "B39",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_01",
+          "cell": "B40",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_21",
+          "cell": "B41",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_26",
+          "cell": "B42",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_25",
+          "cell": "B43",
+          "value": "L 5"
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0007",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!T7:W43",
+      "description": "Surfaces annexes plafonnées (balcon, terrasse étanchée, autres, total) : le catalogue ne prévoit pas d’attribut de surface annexe plafonnée. Le total de surface utile du logement n’est pas indiqué et aucune règle normative de calcul ne permet de le produire à partir de ces colonnes.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_A_03",
+          "cells": "T7:W7",
+          "Balcon": 0,
+          "Terrasse étanchée": 6.1,
+          "Autres": 0,
+          "Total": 6.1
+        },
+        {
+          "object_id": "LOG_A_33",
+          "cells": "T8:W8",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_02",
+          "cells": "T9:W9",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_13",
+          "cells": "T10:W10",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_14",
+          "cells": "T11:W11",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_23",
+          "cells": "T12:W12",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_24",
+          "cells": "T13:W13",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_11",
+          "cells": "T14:W14",
+          "Balcon": 7.3,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.3
+        },
+        {
+          "object_id": "LOG_A_16",
+          "cells": "T15:W15",
+          "Balcon": 7.7,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.7
+        },
+        {
+          "object_id": "LOG_A_21",
+          "cells": "T16:W16",
+          "Balcon": 7.4,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.4
+        },
+        {
+          "object_id": "LOG_A_26",
+          "cells": "T17:W17",
+          "Balcon": 7.6,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.6
+        },
+        {
+          "object_id": "LOG_A_31",
+          "cells": "T18:W18",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_35",
+          "cells": "T19:W19",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_01",
+          "cells": "T20:W20",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_04",
+          "cells": "T21:W21",
+          "Balcon": 0,
+          "Terrasse étanchée": 8.6,
+          "Autres": 0,
+          "Total": 8.6
+        },
+        {
+          "object_id": "LOG_A_12",
+          "cells": "T22:W22",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_15",
+          "cells": "T23:W23",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_22",
+          "cells": "T24:W24",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_25",
+          "cells": "T25:W25",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_32",
+          "cells": "T26:W26",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_34",
+          "cells": "T27:W27",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_02",
+          "cells": "T28:W28",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_03",
+          "cells": "T29:W29",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_13",
+          "cells": "T30:W30",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_14",
+          "cells": "T31:W31",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_04",
+          "cells": "T32:W32",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_11",
+          "cells": "T33:W33",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_12",
+          "cells": "T34:W34",
+          "Balcon": 7.5,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.5
+        },
+        {
+          "object_id": "LOG_B_15",
+          "cells": "T35:W35",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_16",
+          "cells": "T36:W36",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_23",
+          "cells": "T37:W37",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_24",
+          "cells": "T38:W38",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_22",
+          "cells": "T39:W39",
+          "Balcon": 7.36,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.36
+        },
+        {
+          "object_id": "LOG_B_01",
+          "cells": "T40:W40",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_21",
+          "cells": "T41:W41",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_26",
+          "cells": "T42:W42",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_25",
+          "cells": "T43:W43",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0008",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "maisons!E3:K6",
+      "description": "Orientation E-O, absence d’ascenseur dans la colonne Asc. au niveau du logement, niveau RDC et quantité de stationnement extérieur (2 par maison) : aucune correspondance attributaire exacte sur LOG pour ces colonnes. Aucun CAG n’est identifié par le tableau pour la présence d’ascenseur, et aucun emplacement n’est nommé individuellement pour une nouvelle relation AFFECTE_A. Le nombre de places est compatible avec les huit PST validés de ZSE_MAISONS. Le suffixe D des typologies T4D/T5D n’est pas défini dans le document : désignation de type conservée telle quelle, sans inférer une configuration de niveaux.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_M_01",
+          "cells": "E3:K3",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_02",
+          "cells": "E4:K4",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_03",
+          "cells": "E5:K5",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_04",
+          "cells": "E6:K6",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T5D",
+          "park_ext": 2
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0009",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!G68:W68",
+      "description": "Totaux de la feuille (surface habitable : 2445,20 ; annexes réelles : 417,06 ; annexes plafonnées : 320,56) agrégés sur plusieurs logements : aucun attribut de surface habitable totale ou de surface annexe totale sur BAT/RES ni de surface annexe plafonnée. Les surfaces individuelles rattachables sont captées séparément.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": {
+        "surface_habitable": 2445.2,
+        "surface_annexe_reelle": 417.06,
+        "surface_annexe_plafonnee": 320.56
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0001",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 01 — TERRASSEMENT VRD — GENDROT TP",
+      "description": "L’entreprise GENDROT TP est identifiée pour le lot 01 TERRASSEMENT VRD à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_terrassement et entreprise_vrd à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "01",
+        "lot_label": "TERRASSEMENT VRD",
+        "company_raw": "GENDROT TP",
+        "possible_attribute_ids": [
+          "entreprise_terrassement",
+          "entreprise_vrd"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0002",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 02 — GROS OEUVRE — CCE",
+      "description": "L’entreprise CCE est identifiée pour le lot 02 GROS OEUVRE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_go à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "02",
+        "lot_label": "GROS OEUVRE",
+        "company_raw": "CCE",
+        "possible_attribute_ids": [
+          "entreprise_go"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0003",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 03 — CHARPENTE BARDAGE — CMCO",
+      "description": "L’entreprise CMCO est identifiée pour le lot 03 CHARPENTE BARDAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_charpente à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "03",
+        "lot_label": "CHARPENTE BARDAGE",
+        "company_raw": "CMCO",
+        "possible_attribute_ids": [
+          "entreprise_charpente"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0004",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 04 — RAVALEMENT ITE — IMR",
+      "description": "L’entreprise IMR est identifiée pour le lot 04 RAVALEMENT ITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ravalement à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "04",
+        "lot_label": "RAVALEMENT ITE",
+        "company_raw": "IMR",
+        "possible_attribute_ids": [
+          "entreprise_ravalement"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0005",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 05 — COUVERTURE — CMCO",
+      "description": "L’entreprise CMCO est identifiée pour le lot 05 COUVERTURE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_couverture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "05",
+        "lot_label": "COUVERTURE",
+        "company_raw": "CMCO",
+        "possible_attribute_ids": [
+          "entreprise_couverture"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0006",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 06 — ETANCHEITE — SOPREMA",
+      "description": "L’entreprise SOPREMA est identifiée pour le lot 06 ETANCHEITE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_etancheite à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "06",
+        "lot_label": "ETANCHEITE",
+        "company_raw": "SOPREMA",
+        "possible_attribute_ids": [
+          "entreprise_etancheite"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0007",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 07 — MEN EXTERIEURES — RENAULT",
+      "description": "L’entreprise RENAULT est identifiée pour le lot 07 MEN EXTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_exterieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "07",
+        "lot_label": "MEN EXTERIEURES",
+        "company_raw": "RENAULT",
+        "possible_attribute_ids": [
+          "entreprise_menuiseries_exterieures"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0008",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 08 — PORTE AUTO — ABF35",
+      "description": "L’entreprise ABF35 est identifiée pour le lot 08 PORTE AUTO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_porte_automatique à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "08",
+        "lot_label": "PORTE AUTO",
+        "company_raw": "ABF35",
+        "possible_attribute_ids": [
+          "entreprise_porte_automatique"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0009",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 09 — SERRURERIE — ARCOM",
+      "description": "L’entreprise ARCOM est identifiée pour le lot 09 SERRURERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_serrurerie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "09",
+        "lot_label": "SERRURERIE",
+        "company_raw": "ARCOM",
+        "possible_attribute_ids": [
+          "entreprise_serrurerie"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0010",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 10 — MEN INTERIEURES — RENAULT",
+      "description": "L’entreprise RENAULT est identifiée pour le lot 10 MEN INTERIEURES à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_menuiseries_interieures à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "10",
+        "lot_label": "MEN INTERIEURES",
+        "company_raw": "RENAULT",
+        "possible_attribute_ids": [
+          "entreprise_menuiseries_interieures"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0011",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 11 — CLOISONS ISOLATION — FRANGEUL",
+      "description": "L’entreprise FRANGEUL est identifiée pour le lot 11 CLOISONS ISOLATION à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_cloisons à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "11",
+        "lot_label": "CLOISONS ISOLATION",
+        "company_raw": "FRANGEUL",
+        "possible_attribute_ids": [
+          "entreprise_cloisons"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0012",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 12 — REV DE SOLS — CRLC",
+      "description": "L’entreprise CRLC est identifiée pour le lot 12 REV DE SOLS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_revetement_sol_faience à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "12",
+        "lot_label": "REV DE SOLS",
+        "company_raw": "CRLC",
+        "possible_attribute_ids": [
+          "entreprise_revetement_sol_faience"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0013",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 13 — PEINTURE NETTOYAGE — GUERIN PEINTURES",
+      "description": "L’entreprise GUERIN PEINTURES est identifiée pour le lot 13 PEINTURE NETTOYAGE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_peinture à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "13",
+        "lot_label": "PEINTURE NETTOYAGE",
+        "company_raw": "GUERIN PEINTURES",
+        "possible_attribute_ids": [
+          "entreprise_peinture"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0014",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 14 — ASCENSEUR — ORONA",
+      "description": "L’entreprise ORONA est identifiée pour le lot 14 ASCENSEUR à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_ascenseur à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "14",
+        "lot_label": "ASCENSEUR",
+        "company_raw": "ORONA",
+        "possible_attribute_ids": [
+          "entreprise_ascenseur"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0015",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 15 — PLOMBERIE — MAHEY",
+      "description": "L’entreprise MAHEY est identifiée pour le lot 15 PLOMBERIE à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_plomberie à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "15",
+        "lot_label": "PLOMBERIE",
+        "company_raw": "MAHEY",
+        "possible_attribute_ids": [
+          "entreprise_plomberie"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0016",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 16 — CFO — BERNARD Electricté",
+      "description": "L’entreprise BERNARD Electricté est identifiée pour le lot 16 CFO à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfo à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "16",
+        "lot_label": "CFO",
+        "company_raw": "BERNARD Electricté",
+        "possible_attribute_ids": [
+          "entreprise_electricite_cfo"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0017",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 17 — CFA — SYGMATEL",
+      "description": "L’entreprise SYGMATEL est identifiée pour le lot 17 CFA à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_electricite_cfa à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "17",
+        "lot_label": "CFA",
+        "company_raw": "SYGMATEL",
+        "possible_attribute_ids": [
+          "entreprise_electricite_cfa"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0018",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": null,
+      "source_reference": "PDF p. 2, tableau Lots et Entreprises, lot 18 — ESPACES VERTS — JOURDANIERE NAT",
+      "description": "L’entreprise JOURDANIERE NAT est identifiée pour le lot 18 ESPACES VERTS à l’échelle de l’opération CAMELIA / BUCOLIA. Le référentiel rattache entreprise_espaces_verts à BAT, mais le listing ne précise pas les bâtiments couverts par ce lot. Aucun rattachement individuel n’est démontré ; ne pas recopier cette valeur sur tous les BAT.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_value": {
+        "lot_id": "18",
+        "lot_label": "ESPACES VERTS",
+        "company_raw": "JOURDANIERE NAT",
+        "possible_attribute_ids": [
+          "entreprise_espaces_verts"
+        ]
+      }
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "LISTING_ENTREPRISES",
+      "source_id": "SRC_LISTING_ENTREPRISES",
+      "anomaly_id": "ANO_LISTING_ENTREPRISES_0019",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "PDF p. 1, lignes Facilitateur insertion et Concessionnaire",
+      "description": "Le catalogue ne propose pas d’attribut canonique dédié pour ces rôles. La liste ne démontre ni les identifiants de points de livraison ni les relations de desserte physique.",
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "role": "FACILITATEUR INSERTION",
+          "company": "ATOUT CLAUSES"
+        },
+        {
+          "role": "AEP",
+          "company": "EDBR"
+        },
+        {
+          "role": "ELECTRICITE",
+          "company": "ENEDIS"
+        },
+        {
+          "role": "TELECOM",
+          "company": "SOLUTEL"
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0001",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "PAR_AM_362",
+      "proposed_object_type": "PAR",
+      "source_reference": "PDF p. 1 — Identification des biens : terrain à bâtir formant l’îlot C01 de la tranche 1 du lotissement Viennais Sud ; tableau cadastral AM 362, 11 RUE DU PETIT MARAIS, 00 ha 25 a 05 ca.",
+      "description": "La parcelle AM 362 est explicitement identifiée dans l’attestation mais aucun PAR ne figure dans STR-001 ni dans une STR historique. Candidat conservé hors CURRENT.",
+      "confidence_score": 100,
+      "resolution_status": "RESOLUE",
+      "proposal_ids": [
+        "PROP_ATTESTATION_VENTE_0001"
+      ],
+      "resolved_by_structure_version": "STR-002"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0002",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PAR_AM_362",
+      "source_reference": "PDF p. 1 — Il est précisé que l’ACQUEREUR pourra construire sur cette parcelle une surface de plancher de 2664 m² maximum.",
+      "description": "Le plafond de surface de plancher constructible ne correspond à aucun attribut canonique de PAR ou FON. Ne pas confondre avec la surface construite ou cadastrale.",
+      "documentary_value": {
+        "surface_plancher_maximale": 2664,
+        "unit": "m²"
+      },
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_VENTE",
+      "source_id": "SRC_ATTESTATION_VENTE",
+      "anomaly_id": "ANO_ATTESTATION_VENTE_0003",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PAR_AM_362",
+      "source_reference": "PDF p. 1 — Identification des biens et propriété jouissance ; en-tête dossier 1008332 /RL /JG.",
+      "description": "Adresse du terrain, identité de l’acquéreur en tant que propriétaire, date de jouissance et absence de location ou occupation à la vente : pas d’attribut canonique exact sur PAR. Le numéro de dossier notarial n’est pas une référence d’acte attestée ; aucun prix ni référence de publicité foncière n’est fourni.",
+      "documentary_values": {
+        "adresse": "11 rue du Petit Marais, 35520 La Chapelle-des-Fougeretz",
+        "acquereur": "SA d’HLM AIGUILLON CONSTRUCTION",
+        "date_jouissance": "2025-12-15",
+        "occupation": "entièrement libre de location ou occupation",
+        "dossier": "1008332 /RL /JG"
+      },
+      "confidence_score": 100,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0001",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 280 — 0.1.8.5 Bureau d'études thermiques, adresse ZA La Touche, courriel @tyeco2.com",
+      "description": "Le nom du BET thermique n'est pas imprimé dans la rubrique ; ne pas déduire une raison sociale du domaine du courriel.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0002",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 280 — 0.1.11 AMO HQE APAVE ; 0.1.12 ECR ENVIRONNEMENT ; 0.1.13 ACOUSTIBEL",
+      "description": "AMO HQE, BET géotechnique et acoustique : aucun attribut canonique spécifique ; conserver les intervenants en anomalie.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0003",
+      "anomaly_type": "AUTRE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 123, 124, 190 — 1-8-1 Production d’eau chaude individuelle dans chaque logement par chaudière ; 1-8-3 ECS collective ; 3-1-1 PAC pour les 37 logements",
+      "description": "Contradiction interne : le descriptif générique p.123 évoque une chaudière individuelle, mais le chapitre détaillé prévoit l’ECS collective par PAC pour 37 logements. Ne pas assimiler cette contradiction à un changement structurel.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0004",
+      "anomaly_type": "AUTRE",
+      "object_id": "LTE_SS_ECS",
+      "source_reference": "PDF p. 192, 194, 195 — 3-2 — préparateur ECS 2000 litres, local fermé RdC ; 3-8-1 — préparateur local sous-sol, 1730 Litres",
+      "description": "Incohérence de capacité et de localisation dans le CCTP ; les observations sont conservées sans choisir une valeur de référence.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0005",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "BAT_A",
+      "source_reference": "PDF p. 190, 192, 193 — 3-1-1 PAC collective ECS dans local ventilé RdC ; 3-1-3 1 unité dans local technique RdC ; 3-6 1 disconnecteur NF DN15",
+      "description": "Deux locaux SS/PAC existent au RdC du bâtiment A. La prescription d’une PAC dédiée à l’ECS des 37 logements et d’un disconnecteur ne permet pas de choisir le local exact. Attribut chauffage collectif ne convient pas à la PAC exclusivement ECS.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0006",
+      "anomaly_type": "AUTRE",
+      "object_id": "CAG_B",
+      "source_reference": "PDF p. 32-33, 405, 492 — Lot 16 tableau de répartition B R+1/R+2 : ascenseur ; lot 6 p.405 : pas d’ascenseur ; lot 11 p.492 : sans ascenseur",
+      "description": "Contradiction documentaire interne sur la présence d’ascenseur en bâtiment B. Pas d’ajout de cage : le CAG_B existe, l’ascenseur est attributaire.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0007",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 56 — 1-4 — dans chaque logement d’un ou deux détecteurs incendie autonome avertisseur de fumée (suivant plans)",
+      "description": "Nombre exact de DAAF non individualisé ; le CCTP fixe 1 ou 2 selon plan. Ne pas choisir arbitrairement 1 ou 2.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0008",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 51 — 1-2-2-5-1 — antennes en combles si signal le permet, à défaut en pignon",
+      "description": "Nombre d’antennes en toiture non démontré : implantation conditionnelle et quantités non précisées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0009",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 476 — 10.6.3 — boîtes aux lettres groupées dans les halls A et B, suivant plans",
+      "description": "Le nombre de boîtes collectives n’est pas indiqué, le nombre de logements ne démontre pas à lui seul le nombre de boîtes.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0010",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "BAT_B",
+      "source_reference": "PDF p. 164 — 2-1-1 — baignoires B tableau RDC 2 / R+1 3 / R+2 1 / R+3 5, total 11",
+      "description": "B comporte RDC, R+1 et R+2 uniquement ; tableau de baignoires incohérent sur les niveaux hauts. Total 11 conforme au nombre de SDB mais ne permet pas d’attribuer sans arbitrage les 6 baignoires restantes.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0011",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 164-167 — 2-1-1 à 2-1-7 — quantités indicatives suivant plans, receveurs à poser sans objet",
+      "description": "Autres SDE de la structure au-delà des huit douches explicitement localisées : nomenclature des receveurs ambiguë. Aucun zéro déduit.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0012",
+      "anomaly_type": "AUTRE",
+      "object_id": "BAT_B",
+      "source_reference": "PDF p. 171 — 2-1-15 — WC standard B : 2 / 6 / 6 / 5 par niveaux, total 19",
+      "description": "Répartition du tableau WC bâtiment B mentionnant R+3 alors que le bâtiment validé s’arrête à R+2 ; les quantités de WC standard ne permettent pas d’identifier chaque WC par modèle.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0013",
+      "anomaly_type": "OBJET_STRUCTURE_ABSENT",
+      "object_id": "LTE_B_GAINES_R2_CCTP",
+      "source_reference": "PDF p. 33, 270, 433 — Bâtiment B R+2 : 1 local gaines concessionnaires; tableau finitions : Local gaines palières; nomenclature portes R+2 local gaines palières",
+      "description": "Local gaines palières R+2 du B démontré par trois rubriques. Absent de STR-002 et STR-001 ; parent palier/couloir R+2.",
+      "confidence_score": 99,
+      "resolution_status": "OUVERTE",
+      "proposed_object_type": "LTE",
+      "proposal_ids": [
+        "PROP_CCTP_0001"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0014",
+      "anomaly_type": "INCOHERENCE_STRUCTURE",
+      "object_id": "BAT_A",
+      "source_reference": "PDF p. 32, 269, 432 — Bâtiment A 3ème étage : 2 celliers ; tableau finitions R+3 celliers privatifs sur couloir ; nomenclature portes R+3 celliers privatifs sur couloir",
+      "description": "Deux celliers privatifs R+3 décrits ; aucun DEP sous CIR_A_R3 dans STR-002. Les deux rangements extérieurs A sont au R+1 et ne peuvent être assimilés. Identités individuelles à qualifier.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_count": 2,
+      "validated_count": 0,
+      "proposal_ids": [
+        "PROP_CCTP_0002"
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0015",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "BAT_SS",
+      "source_reference": "PDF p. 31, 269, 432 — Sous-sol : 1 placard IRVE, 1 placard tarif jaune ECS, 1 placard SG ; tableaux placards techniques",
+      "description": "Placards et façades de gaines non nécessairement locaux techniques autonomes. Ne pas créer de LTE sans volume physique démontré.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0016",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "BAT_B",
+      "source_reference": "PDF p. 170-171, 270 — WC standard locaux communs bâtiment B : 1 ; tableau finitions local ménage avec vidoir",
+      "description": "Un WC du local commun est prévu sans local WC autonome identifié ni emplacement précis. Ne pas créer une pièce ou un local à partir d’un appareil.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0017",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "RES",
+      "source_reference": "PDF p. 276 — 0.1.1 et 0.1.2 — 37 logements locatifs, 4 maisons BRS, perméabilité à l’air, acoustique",
+      "description": "Les objectifs chiffrés de perméabilité et les performances détaillées ne disposent pas d’attributs canoniques dédiés dans le catalogue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0018",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "RES",
+      "source_reference": "PDF p. 403, 405 — 6.2.4 — terrasses RDC A/B sur parking, terrasse logement 16 ; 6.2.5.3 — terrasses hors emprise sous-sol et balcons non étanchés",
+      "description": "Étanchéité rattachable seulement après identification précise de l’emprise parking et du logement 16 (A ou B).",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "anomaly_id": "ANO_CCTP_0019",
+      "anomaly_type": "AUTRE",
+      "object_id": "LTE_B_CTA",
+      "source_reference": "PDF p. 92, 218 — Lot 15 p.92 local CTA en combles ; lot 14 p.218 local technique situé au RdC du bâtiment B",
+      "description": "Localisation CTA contradictoire à l’intérieur du même dossier ; pas de déplacement de LTE_B_CTA.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0001",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 37–41",
+      "description": "SAS CDLP : attestation d’assurance des économistes, L’Auxiliaire, validité 01/01/2025–31/12/2025. Aucun attribut canonique spécifique pour l’assurance de l’économiste ; ne pas assimiler à l’assurance MOEX.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0002",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 64–69",
+      "description": "ECR ENVIRONNEMENT GROUPE : SMABTP, attestation de responsabilité professionnelle, période 01/01/2025–31/12/2025 ; missions géotechniques et environnementales. Pas d’attribut canonique d’assurance BET géotechnique/environnement.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0003",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 110–111",
+      "description": "SARL COBATI RENNES : Abeille IARD & Santé, RC professionnelle de coordination SPS, 01/01/2025–31/12/2025. Pas d’attribut assurance SPS.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0004",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 157–158",
+      "description": "SAS APAVE : AXA France IARD, RC entreprise, 01/01/2025–31/12/2025. APAVE identifiée comme AMO HQE dans CCTP, pas comme contrôleur technique du programme ; pas d’attribut assurance AMO HQE.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0005",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 1–158",
+      "description": "Attestations générales des intervenants et entreprises, sans désignation explicite de l’opération CAMELIA / BUCOLIA ni date d’ouverture du chantier. Les assureurs et périodes sont documentés, mais la couverture effective de ce chantier (périmètre, date d’ouverture, seuils et conditions) ne peut pas être vérifiée à partir de ce jeu et des observations consolidées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0006",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 70–77",
+      "description": "FRANGEUL : période documentée du 01/09/2024 au 01/09/2025 ; absence d’attestation renouvelée dans le jeu. Ne pas conclure à l’absence de couverture ; date d’ouverture du chantier non démontrée.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "anomaly_id": "ANO_ATTESTATION_ASSURANCE_0007",
+      "anomaly_type": "SOURCE_AMBIGUE",
+      "object_id": "PRG",
+      "source_reference": "PDF p. 100–109",
+      "description": "JOURDANIERE NATURE SARL : période documentée du 01/01/2025 au 30/06/2025 ; absence d’attestation renouvelée dans ce jeu. Ne pas conclure à l’absence de couverture.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE"
+    }
   ]
 }

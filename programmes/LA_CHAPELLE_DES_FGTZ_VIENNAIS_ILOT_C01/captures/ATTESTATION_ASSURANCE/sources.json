@@ -1,0 +1,17 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "ATTESTATION_ASSURANCE",
+  "sources": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "source_id": "SRC_ATTESTATION_ASSURANCE",
+      "filename": "ATTESTATION_ASSURANCE.pdf",
+      "document_type": "Dossier assemblé d’attestations d’assurance professionnelle et décennale des intervenants et entreprises",
+      "document_date": null,
+      "sha256": "4c8587d9417b5d7c9b60572deaef5ab237c51089dc66937da07fc0704754aeef",
+      "page_count": 158,
+      "comment": "Dates propres à chaque attestation, généralement 2025 ; pas de date documentaire unique. Extraction texte des pages natives et OCR des 46 pages numérisées sans texte, contrôle visuel des pages d’identification OCR. L’assurance est documentée au niveau programme par rapprochement avec le listing et le CCTP ; aucune preuve de couverture effective du chantier. Numéros de police et coordonnées non reproduits : aucun attribut canonique distinct."
+    }
+  ]
+}

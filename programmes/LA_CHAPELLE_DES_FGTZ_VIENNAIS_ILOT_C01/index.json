@@ -35,6 +35,13 @@
       "mode": "CAPTATION_INCREMENTALE",
       "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/CCTP",
       "structure_version": "STR-002"
+    },
+    {
+      "capture_id": "ATTESTATION_ASSURANCE",
+      "sequence": 6,
+      "mode": "CAPTATION_INCREMENTALE",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/ATTESTATION_ASSURANCE",
+      "structure_version": "STR-002"
     }
   ],
   "structures": [
