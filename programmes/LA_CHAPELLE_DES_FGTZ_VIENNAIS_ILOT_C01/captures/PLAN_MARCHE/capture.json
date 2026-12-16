@@ -1,0 +1,16 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "PLAN_MARCHE",
+  "sequence": 1,
+  "mode": "INITIALISATION_PROGRAMME",
+  "ariane_version": "1.5.0",
+  "structure_version": "PROPOSEE",
+  "immutable": true,
+  "files": {
+    "sources": "sources.json",
+    "structure_proposee": "structure_proposee.json",
+    "observations": "observations.json",
+    "relations": "relations.json",
+    "anomalies": "anomalies.json"
+  }
+}

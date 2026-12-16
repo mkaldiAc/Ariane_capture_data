@@ -1,10 +1,14 @@
 {
   "schema_version": "1.0",
-  "ariane_version": "1.4.0",
+  "ariane_version": "1.5.0",
   "programmes": [
     {
       "programme_id": "BRECE_LE_GRAND_DOMAINE",
       "index_path": "programmes/BRECE_LE_GRAND_DOMAINE/index.json"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "index_path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/index.json"
     }
   ]
 }

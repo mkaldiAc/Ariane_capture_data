@@ -1,0 +1,18 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "captures": [
+    {
+      "capture_id": "PLAN_MARCHE",
+      "sequence": 1,
+      "mode": "INITIALISATION_PROGRAMME",
+      "path": "programmes/LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01/captures/PLAN_MARCHE",
+      "structure_version": "PROPOSEE"
+    }
+  ],
+  "structures": [],
+  "current": {
+    "available": false,
+    "structure_version": null,
+    "path": null
+  }
+}
