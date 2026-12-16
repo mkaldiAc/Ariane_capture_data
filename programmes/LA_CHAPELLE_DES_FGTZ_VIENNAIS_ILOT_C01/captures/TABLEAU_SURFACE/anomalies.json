@@ -1,0 +1,676 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "TABLEAU_SURFACE",
+  "anomalies": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0001",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_11",
+      "source_reference": "collectif!N33 (Balcon, surface annexe réelle : 18.90) ; F33 : B11",
+      "description": "Surface annexe réelle de 18.90 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_11_21_119 : Jardin D'Hiver, EXP_B_11_21_120 : Balcon, EXP_B_11_21_123 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_11_21_119",
+        "EXP_B_11_21_120",
+        "EXP_B_11_21_123"
+      ],
+      "value_raw": "18.90",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0002",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_16",
+      "source_reference": "collectif!N36 (Balcon, surface annexe réelle : 19.10) ; F36 : B16",
+      "description": "Surface annexe réelle de 19.10 classée « Balcon » dans le tableau. La STR comporte 2 espaces extérieurs privatifs (EXP_B_16_21_121 : Jardin D'Hiver, EXP_B_16_21_122 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_16_21_121",
+        "EXP_B_16_21_122"
+      ],
+      "value_raw": "19.10",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0003",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_01",
+      "source_reference": "collectif!O40 (Terrasse étanchée, surface annexe réelle : 24.90) ; F40 : B01",
+      "description": "Surface annexe réelle de 24.90 classée « Terrasse étanchée » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_01_21_46 : Jardin D'Hiver, EXP_B_01_21_47 : Terrasse, EXP_B_01_21_48 : Terrasse). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_01_21_46",
+        "EXP_B_01_21_47",
+        "EXP_B_01_21_48"
+      ],
+      "value_raw": "24.90",
+      "column_label": "Terrasse étanchée"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0004",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_21",
+      "source_reference": "collectif!N41 (Balcon, surface annexe réelle : 17.60) ; F41 : B21",
+      "description": "Surface annexe réelle de 17.60 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_21_22_55 : Jardin D'Hiver, EXP_B_21_22_56 : Balcon, EXP_B_21_22_57 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_21_22_55",
+        "EXP_B_21_22_56",
+        "EXP_B_21_22_57"
+      ],
+      "value_raw": "17.60",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0005",
+      "anomaly_type": "RATTACHEMENT_AMBIGU",
+      "object_id": "LOG_B_26",
+      "source_reference": "collectif!N42 (Balcon, surface annexe réelle : 20.00) ; F42 : B26",
+      "description": "Surface annexe réelle de 20.00 classée « Balcon » dans le tableau. La STR comporte 3 espaces extérieurs privatifs (EXP_B_26_22_58 : Balcon, EXP_B_26_22_59 : Jardin D'Hiver, EXP_B_26_22_60 : Balcon). Le tableau ne ventile pas la surface entre ces objets et ne démontre ni leur regroupement physique ni leur retrait. Aucune valeur individuelle ne peut être retenue.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "candidate_object_ids": [
+        "EXP_B_26_22_58",
+        "EXP_B_26_22_59",
+        "EXP_B_26_22_60"
+      ],
+      "value_raw": "20.00",
+      "column_label": "Balcon"
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0006",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!B7:B43",
+      "description": "Typologie LU (L 0 à L 5) : codification distincte de la typologie physique, sans attribut dédié ni règle de conversion normative. Les typologies physiques C ont été captées.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_A_03",
+          "cell": "B7",
+          "value": "L 0"
+        },
+        {
+          "object_id": "LOG_A_33",
+          "cell": "B8",
+          "value": "L 1"
+        },
+        {
+          "object_id": "LOG_A_02",
+          "cell": "B9",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_13",
+          "cell": "B10",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_14",
+          "cell": "B11",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_23",
+          "cell": "B12",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_24",
+          "cell": "B13",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_A_11",
+          "cell": "B14",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_16",
+          "cell": "B15",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_21",
+          "cell": "B16",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_26",
+          "cell": "B17",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_31",
+          "cell": "B18",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_35",
+          "cell": "B19",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_A_01",
+          "cell": "B20",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_04",
+          "cell": "B21",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_12",
+          "cell": "B22",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_15",
+          "cell": "B23",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_22",
+          "cell": "B24",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_25",
+          "cell": "B25",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_32",
+          "cell": "B26",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_A_34",
+          "cell": "B27",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_02",
+          "cell": "B28",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_03",
+          "cell": "B29",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_13",
+          "cell": "B30",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_14",
+          "cell": "B31",
+          "value": "L 2"
+        },
+        {
+          "object_id": "LOG_B_04",
+          "cell": "B32",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_11",
+          "cell": "B33",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_12",
+          "cell": "B34",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_15",
+          "cell": "B35",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_16",
+          "cell": "B36",
+          "value": "L 3"
+        },
+        {
+          "object_id": "LOG_B_23",
+          "cell": "B37",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_24",
+          "cell": "B38",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_22",
+          "cell": "B39",
+          "value": "L 4"
+        },
+        {
+          "object_id": "LOG_B_01",
+          "cell": "B40",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_21",
+          "cell": "B41",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_26",
+          "cell": "B42",
+          "value": "L 5"
+        },
+        {
+          "object_id": "LOG_B_25",
+          "cell": "B43",
+          "value": "L 5"
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0007",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!T7:W43",
+      "description": "Surfaces annexes plafonnées (balcon, terrasse étanchée, autres, total) : le catalogue ne prévoit pas d’attribut de surface annexe plafonnée. Le total de surface utile du logement n’est pas indiqué et aucune règle normative de calcul ne permet de le produire à partir de ces colonnes.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_A_03",
+          "cells": "T7:W7",
+          "Balcon": 0,
+          "Terrasse étanchée": 6.1,
+          "Autres": 0,
+          "Total": 6.1
+        },
+        {
+          "object_id": "LOG_A_33",
+          "cells": "T8:W8",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_02",
+          "cells": "T9:W9",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_13",
+          "cells": "T10:W10",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_14",
+          "cells": "T11:W11",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_23",
+          "cells": "T12:W12",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_24",
+          "cells": "T13:W13",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_11",
+          "cells": "T14:W14",
+          "Balcon": 7.3,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.3
+        },
+        {
+          "object_id": "LOG_A_16",
+          "cells": "T15:W15",
+          "Balcon": 7.7,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.7
+        },
+        {
+          "object_id": "LOG_A_21",
+          "cells": "T16:W16",
+          "Balcon": 7.4,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.4
+        },
+        {
+          "object_id": "LOG_A_26",
+          "cells": "T17:W17",
+          "Balcon": 7.6,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.6
+        },
+        {
+          "object_id": "LOG_A_31",
+          "cells": "T18:W18",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_35",
+          "cells": "T19:W19",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_01",
+          "cells": "T20:W20",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_04",
+          "cells": "T21:W21",
+          "Balcon": 0,
+          "Terrasse étanchée": 8.6,
+          "Autres": 0,
+          "Total": 8.6
+        },
+        {
+          "object_id": "LOG_A_12",
+          "cells": "T22:W22",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_15",
+          "cells": "T23:W23",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_22",
+          "cells": "T24:W24",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_25",
+          "cells": "T25:W25",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_32",
+          "cells": "T26:W26",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_A_34",
+          "cells": "T27:W27",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_02",
+          "cells": "T28:W28",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_03",
+          "cells": "T29:W29",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_13",
+          "cells": "T30:W30",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_14",
+          "cells": "T31:W31",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_04",
+          "cells": "T32:W32",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_11",
+          "cells": "T33:W33",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_12",
+          "cells": "T34:W34",
+          "Balcon": 7.5,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.5
+        },
+        {
+          "object_id": "LOG_B_15",
+          "cells": "T35:W35",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_16",
+          "cells": "T36:W36",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_23",
+          "cells": "T37:W37",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_24",
+          "cells": "T38:W38",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_22",
+          "cells": "T39:W39",
+          "Balcon": 7.36,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 7.36
+        },
+        {
+          "object_id": "LOG_B_01",
+          "cells": "T40:W40",
+          "Balcon": 0,
+          "Terrasse étanchée": 9,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_21",
+          "cells": "T41:W41",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_26",
+          "cells": "T42:W42",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        },
+        {
+          "object_id": "LOG_B_25",
+          "cells": "T43:W43",
+          "Balcon": 9,
+          "Terrasse étanchée": 0,
+          "Autres": 0,
+          "Total": 9
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0008",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "maisons!E3:K6",
+      "description": "Orientation E-O, absence d’ascenseur dans la colonne Asc. au niveau du logement, niveau RDC et quantité de stationnement extérieur (2 par maison) : aucune correspondance attributaire exacte sur LOG pour ces colonnes. Aucun CAG n’est identifié par le tableau pour la présence d’ascenseur, et aucun emplacement n’est nommé individuellement pour une nouvelle relation AFFECTE_A. Le nombre de places est compatible avec les huit PST validés de ZSE_MAISONS. Le suffixe D des typologies T4D/T5D n’est pas défini dans le document : désignation de type conservée telle quelle, sans inférer une configuration de niveaux.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": [
+        {
+          "object_id": "LOG_M_01",
+          "cells": "E3:K3",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_02",
+          "cells": "E4:K4",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_03",
+          "cells": "E5:K5",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T4D",
+          "park_ext": 2
+        },
+        {
+          "object_id": "LOG_M_04",
+          "cells": "E6:K6",
+          "orientation": "E-O",
+          "ascenseur": "Non",
+          "niveau": "RDC",
+          "type": "T5D",
+          "park_ext": 2
+        }
+      ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "anomaly_id": "ANO_TABLEAU_SURFACE_0009",
+      "anomaly_type": "ATTRIBUT_NON_CAPTABLE",
+      "object_id": null,
+      "source_reference": "collectif!G68:W68",
+      "description": "Totaux de la feuille (surface habitable : 2445,20 ; annexes réelles : 417,06 ; annexes plafonnées : 320,56) agrégés sur plusieurs logements : aucun attribut de surface habitable totale ou de surface annexe totale sur BAT/RES ni de surface annexe plafonnée. Les surfaces individuelles rattachables sont captées séparément.",
+      "confidence_score": 95,
+      "resolution_status": "OUVERTE",
+      "documentary_values": {
+        "surface_habitable": 2445.2,
+        "surface_annexe_reelle": 417.06,
+        "surface_annexe_plafonnee": 320.56
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "TABLEAU_SURFACE",
+  "sources": [
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "TABLEAU_SURFACE",
+      "source_id": "SRC_TABLEAU_SURFACE",
+      "filename": "Tableau des surfaces.xls",
+      "document_type": "Tableau des surfaces (classeur Excel)",
+      "document_date": null,
+      "sha256": "b13bc3cf6dd95484de17a36fe83e2d2f82c553881be165b8cd70164f61ad209d",
+      "comment": "Feuilles maisons (4 lignes), collectif (37 lignes) et Param (listes de paramétrage, non assimilées à des faits du programme). Les en-têtes de surface ne portent pas de symbole d’unité : unité source non renseignée, normalisation dans l’unité normative m², cohérente avec l’intitulé des surfaces de logements ; valeurs affichées à deux décimales. Date documentaire non attestée ; la date de modification du fichier ne vaut pas date du document."
+    }
+  ]
+}
