@@ -1,0 +1,8 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "CCTP",
+  "structure_version": "STR-002",
+  "objects": [
+    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","structure_version":"STR-002","object_id":"LTE_B_GAINES_R2_CCTP","object_type":"LTE","object_status":"CANDIDAT_STRUCTURE","label":"Local gaines palières B R+2","parent_object_id":"CIR_B_R2","candidate_anomaly_id":"ANO_CCTP_0013","page_or_plan":"PDF p. 33, 270, 433","source_anchor":"PDF p. 33, 270, 433 — Bâtiment B R+2 : 1 local gaines concessionnaires; tableau finitions : Local gaines palières; nomenclature portes R+2 local gaines palières","identification_mode":"EXPLICITE","confidence_score":99,"characteristics":{"type_local_technique":"Autre local technique"}}
+  ]
+}

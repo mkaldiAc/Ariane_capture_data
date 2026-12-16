@@ -1,0 +1,7 @@
+{
+  "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+  "capture_id": "CCTP",
+  "sources": [
+    {"programme_id":"LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01","capture_id":"CCTP","source_id":"SRC_CCTP","filename":"CCTP.pdf","document_type":"Cahier des clauses techniques particulières — dossier marché, lots 0 à 18 et tableaux annexes","document_date":"2025-11-21","sha256":"731b440ae1022abdd675c9cc6244992eede2f1314a505bdbef37bb10a33de67f","page_count":533,"comment":"CCTP assemblé ; lots techniques datés du 19/11/2025, lots architecturaux et tableaux datés du 21/11/2025. Prescriptions contractuelles de phase marché, pas constat d’exécution. Analyse textuelle des 533 pages avec recherche ciblée des attributs canoniques et lecture des sections pertinentes. Les numéros de page sont ceux du PDF assemblé."}
+  ]
+}

@@ -28,6 +28,44 @@
           "structure_version": "STR-002"
         }
       ]
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "proposal_id": "PROP_CCTP_0001",
+      "operation": "AJOUT",
+      "qualification_status": "IDENTIFIEE",
+      "object_id": "LTE_B_GAINES_R2_CCTP",
+      "object_type": "LTE",
+      "from_parent_object_id": null,
+      "to_parent_object_id": "CIR_B_R2",
+      "source_anchor": "PDF p. 33, 270, 433 — 1 local pour les gaines concessionnaires au R+2 ; local gaines palières dans tableaux finitions/portes",
+      "anomaly_id": "ANO_CCTP_0013",
+      "description": "Intégrer le local gaines palières R+2 du bâtiment B après arbitrage humain.",
+      "evidence": "PDF p. 33, 270, 433 — 1 local pour les gaines concessionnaires au R+2 ; local gaines palières dans tableaux finitions/portes",
+      "confidence_score": 99,
+      "resolution_status": "A_TRAITER",
+      "decision_history": []
+    },
+    {
+      "programme_id": "LA_CHAPELLE_DES_FGTZ_VIENNAIS_ILOT_C01",
+      "capture_id": "CCTP",
+      "source_id": "SRC_CCTP",
+      "proposal_id": "PROP_CCTP_0002",
+      "operation": "AJOUT",
+      "qualification_status": "A_QUALIFIER",
+      "object_id": null,
+      "object_type": "DEP",
+      "from_parent_object_id": null,
+      "to_parent_object_id": null,
+      "source_anchor": "PDF p. 32, 269, 432 — 2 celliers au R+3 A ; celliers privatifs sur couloir",
+      "anomaly_id": "ANO_CCTP_0014",
+      "description": "Qualifier les deux celliers du R+3 A avant création d’identités individuelles.",
+      "evidence": "PDF p. 32, 269, 432 — 2 celliers au R+3 A ; celliers privatifs sur couloir",
+      "confidence_score": 95,
+      "resolution_status": "A_TRAITER",
+      "decision_history": []
     }
   ]
 }
