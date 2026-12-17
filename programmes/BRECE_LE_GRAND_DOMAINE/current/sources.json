@@ -340,6 +340,16 @@
       "document_date": null,
       "sha256": "5e4f6e8880f9fb8f7af8d7747c6705cce41ce1054ebac99a091aeb0f4372c028",
       "comment": "PDF de 135 pages, attestations de plusieurs assurés émises à des dates différentes (notamment 2023-2024). La période de chaque attestation est conservée par observation. Ne constitue pas à lui seul une police dommages-ouvrage souscrite par le maître d'ouvrage."
+    },
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "source_id": "SRC_ZONAGE_001",
+      "filename": "ZONAGE(2).pdf",
+      "document_type": "Synthèse de déclaration orale — zonages territoriaux",
+      "document_date": "2026-12-17",
+      "sha256": "01709b3222ea073b6f75e900625e686ff2df0a2f93b7e9cd18573eca5752aa96",
+      "comment": "Déclaration orale à l’issue de la réunion de chantier du 17 décembre 2026 ; informations non vérifiées auprès de sources administratives."
     }
   ]
 }

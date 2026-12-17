@@ -1,0 +1,16 @@
+{
+  "programme_id": "BRECE_LE_GRAND_DOMAINE",
+  "capture_id": "ZONAGE",
+  "sources": [
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "source_id": "SRC_ZONAGE_001",
+      "filename": "ZONAGE(2).pdf",
+      "document_type": "Synthèse de déclaration orale — zonages territoriaux",
+      "document_date": "2026-12-17",
+      "sha256": "01709b3222ea073b6f75e900625e686ff2df0a2f93b7e9cd18573eca5752aa96",
+      "comment": "Déclaration orale à l’issue de la réunion de chantier du 17 décembre 2026 ; informations non vérifiées auprès de sources administratives."
+    }
+  ]
+}

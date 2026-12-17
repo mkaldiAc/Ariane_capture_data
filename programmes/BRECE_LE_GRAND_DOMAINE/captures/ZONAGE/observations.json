@@ -1,0 +1,106 @@
+{
+  "programme_id": "BRECE_LE_GRAND_DOMAINE",
+  "capture_id": "ZONAGE",
+  "observations": [
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "structure_version": "STR-006",
+      "source_id": "SRC_ZONAGE_001",
+      "observation_id": "OBS_ZONAGE_0001",
+      "object_id": "PAR_PC_01",
+      "attribute_id": "zone_qpv",
+      "structural_binding_status": "RATTACHE_STRUCTURE_VALIDEE",
+      "value_raw": "Non",
+      "value_normalized": false,
+      "unit_raw": null,
+      "unit_normalized": null,
+      "page_or_plan": "page 1",
+      "source_anchor": "Tableau « Zonages territoriaux », ligne QPV, colonne « Appartenance » : Non. En-tête : Brécé – Le Grand Domaine.",
+      "identification_mode": "DEDUIT",
+      "derivation_rule": "Valeur Non explicite, normalisée en booléen false ; rattachement au seul objet PAR du programme dans STR-006 (PAR_PC_01, parcelle AC 190), le document désignant le programme mais ne citant pas sa référence cadastrale.",
+      "confidence": {
+        "score": 94,
+        "evidence_score": 30,
+        "object_binding_score": 24,
+        "semantic_match_score": 25,
+        "transformation_score": 15
+      }
+    },
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "structure_version": "STR-006",
+      "source_id": "SRC_ZONAGE_001",
+      "observation_id": "OBS_ZONAGE_0002",
+      "object_id": "PAR_PC_01",
+      "attribute_id": "zone_zrr",
+      "structural_binding_status": "RATTACHE_STRUCTURE_VALIDEE",
+      "value_raw": "Non",
+      "value_normalized": false,
+      "unit_raw": null,
+      "unit_normalized": null,
+      "page_or_plan": "page 1",
+      "source_anchor": "Tableau « Zonages territoriaux », ligne ZRR, colonne « Appartenance » : Non. En-tête : Brécé – Le Grand Domaine.",
+      "identification_mode": "DEDUIT",
+      "derivation_rule": "Valeur Non explicite, normalisée en booléen false ; rattachement au seul objet PAR du programme dans STR-006 (PAR_PC_01, parcelle AC 190), le document désignant le programme mais ne citant pas sa référence cadastrale.",
+      "confidence": {
+        "score": 94,
+        "evidence_score": 30,
+        "object_binding_score": 24,
+        "semantic_match_score": 25,
+        "transformation_score": 15
+      }
+    },
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "structure_version": "STR-006",
+      "source_id": "SRC_ZONAGE_001",
+      "observation_id": "OBS_ZONAGE_0003",
+      "object_id": "PAR_PC_01",
+      "attribute_id": "zone_frr",
+      "structural_binding_status": "RATTACHE_STRUCTURE_VALIDEE",
+      "value_raw": "Non",
+      "value_normalized": false,
+      "unit_raw": null,
+      "unit_normalized": null,
+      "page_or_plan": "page 1",
+      "source_anchor": "Tableau « Zonages territoriaux », ligne FRR, colonne « Appartenance » : Non. En-tête : Brécé – Le Grand Domaine.",
+      "identification_mode": "DEDUIT",
+      "derivation_rule": "Valeur Non explicite, normalisée en booléen false ; rattachement au seul objet PAR du programme dans STR-006 (PAR_PC_01, parcelle AC 190), le document désignant le programme mais ne citant pas sa référence cadastrale.",
+      "confidence": {
+        "score": 94,
+        "evidence_score": 30,
+        "object_binding_score": 24,
+        "semantic_match_score": 25,
+        "transformation_score": 15
+      }
+    },
+    {
+      "programme_id": "BRECE_LE_GRAND_DOMAINE",
+      "capture_id": "ZONAGE",
+      "structure_version": "STR-006",
+      "source_id": "SRC_ZONAGE_001",
+      "observation_id": "OBS_ZONAGE_0004",
+      "object_id": "PRG_BRECE_LE_GRAND_DOMAINE",
+      "attribute_id": "repere_source",
+      "structural_binding_status": "RATTACHE_STRUCTURE_VALIDEE",
+      "value_raw": "Brécé – Le Grand Domaine",
+      "value_normalized": "Brécé – Le Grand Domaine",
+      "unit_raw": null,
+      "unit_normalized": null,
+      "page_or_plan": "page 1",
+      "source_anchor": "En-tête du document : « Brécé – Le Grand Domaine »",
+      "identification_mode": "EXPLICITE",
+      "derivation_rule": null,
+      "confidence": {
+        "score": 100,
+        "evidence_score": 30,
+        "object_binding_score": 30,
+        "semantic_match_score": 25,
+        "transformation_score": 15
+      }
+    }
+  ]
+}

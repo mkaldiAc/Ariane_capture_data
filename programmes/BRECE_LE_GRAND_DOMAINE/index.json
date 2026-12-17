@@ -70,6 +70,13 @@
       "mode": "CAPTATION_INCREMENTALE",
       "path": "programmes/BRECE_LE_GRAND_DOMAINE/captures/ASSURANCE_DO",
       "structure_version": "STR-006"
+    },
+    {
+      "capture_id": "ZONAGE",
+      "sequence": 11,
+      "mode": "CAPTATION_INCREMENTALE",
+      "path": "programmes/BRECE_LE_GRAND_DOMAINE/captures/ZONAGE",
+      "structure_version": "STR-006"
     }
   ],
   "structures": [
